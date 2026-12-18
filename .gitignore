@@ -1,0 +1,31 @@
+# LaTeX build artefacts
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.fls
+*.fdb_latexmk
+*.lof
+*.lot
+*.brf
+
+# the IEEE class file is not redistributed
+manuscript/ieeeaccess.cls
+
+# script output
+sample_300_redrawn.csv
+
+# never commit these
+acm_submission/
+archive/
+old/
+*.ris.cache.json
+*_cache.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

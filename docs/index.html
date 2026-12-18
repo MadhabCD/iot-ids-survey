@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Investigator-Centered Real-Time IoT IDS Using ML and XAI</title>
+<meta name="description" content="A systematic survey of machine learning and explainable AI for IoT intrusion detection, read from the position of the forensic investigator. Every reported selection figure can be recomputed from the evidence files.">
+<meta name="author" content="Madhab Chandra Das, Sajid Ahmed, Qingzhong Liu">
+<meta property="og:title" content="Investigator-Centered Real-Time IoT IDS Using ML and XAI">
+<meta property="og:description" content="A systematic survey of ML and XAI for IoT intrusion detection. Every reported selection figure can be recomputed from the evidence files.">
+<meta property="og:type" content="article">
+<style>
+  :root{
+    --paper:#eef1f4;
+    --ink:#142030;
+    --ink-soft:#4c5e6e;
+    --rule:#c6d0d9;
+    --rule-soft:#dbe2e8;
+    --accent:#0e6e72;
+    --accent-bg:rgba(14,110,114,.07);
+    --measure:66ch;
+    --sans:-apple-system,BlinkMacSystemFont,"Helvetica Neue","Segoe UI",Inter,Arial,sans-serif;
+    --serif:Charter,"Bitstream Charter","Sitka Text",Cambria,Georgia,"Times New Roman",serif;
+    --mono:ui-monospace,"SF Mono","Cascadia Mono",Menlo,Consolas,"Liberation Mono",monospace;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      --paper:#111a23;
+      --ink:#dae3ea;
+      --ink-soft:#8da0b0;
+      --rule:#2a3741;
+      --rule-soft:#1d2831;
+      --accent:#52b7bc;
+      --accent-bg:rgba(82,183,188,.1);
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--serif);
+    font-size:1.0625rem;
+    line-height:1.62;
+    font-kerning:normal;
+    text-rendering:optimizeLegibility;
+  }
+  .wrap{max-width:62rem;margin-left:auto;margin-right:auto;padding-left:1.5rem;padding-right:1.5rem}
+  p{max-width:var(--measure)}
+
+  a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--rule)}
+  a:hover{border-bottom-color:var(--accent)}
+  a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:1px}
+
+  /* ---------- masthead ---------- */
+  header{padding:4.5rem 0 3rem}
+  h1{
+    font-family:var(--sans);
+    font-weight:700;
+    font-size:clamp(2rem,4.3vw,3.05rem);
+    line-height:1.04;
+    letter-spacing:-.022em;
+    margin:0 0 1.5rem;
+    max-width:26ch;
+    text-wrap:balance;
+  }
+  h1 .sub{display:block;font-size:.52em;font-weight:500;letter-spacing:-.01em;color:var(--ink-soft);margin-top:.7rem}
+  .byline{font-family:var(--sans);font-size:.95rem;line-height:1.55;margin:0;color:var(--ink)}
+  .byline span{color:var(--ink-soft)}
+  .status{
+    font-family:var(--sans);font-size:.85rem;color:var(--ink-soft);
+    margin:1.4rem 0 0;padding-top:1.1rem;border-top:1px solid var(--rule);max-width:none;
+  }
+  .standfirst{
+    font-size:1.24rem;line-height:1.55;margin:2.8rem 0 0;max-width:52ch;
+  }
+
+  /* ---------- sections ---------- */
+  section{padding:3.4rem 0}
+  section + section{border-top:1px solid var(--rule-soft)}
+  h2{
+    font-family:var(--sans);font-weight:700;
+    font-size:1.26rem;letter-spacing:-.012em;line-height:1.3;
+    margin:0 0 .5rem;
+  }
+  .lede{color:var(--ink-soft);font-size:1rem;margin:0 0 2rem;max-width:58ch}
+
+  /* ---------- findings ---------- */
+  .finding{
+    font-family:var(--sans);font-weight:700;
+    font-size:clamp(2rem,6.4vw,3.4rem);line-height:1.02;letter-spacing:-.025em;
+    margin:0 0 1.1rem;max-width:28ch;
+  }
+  .finding em{font-style:normal;color:var(--accent)}
+  .audit{margin:2.4rem 0 0;padding:0;list-style:none;max-width:var(--measure)}
+  .audit li{padding:.75rem 0;border-top:1px solid var(--rule-soft);
+          display:grid;grid-template-columns:3.2ch 1fr;column-gap:1rem;align-items:baseline}
+  .audit li:last-child{border-bottom:1px solid var(--rule-soft)}
+  .audit b{font-family:var(--sans);font-variant-numeric:tabular-nums;font-weight:700;
+         text-align:right;color:var(--accent)}
+
+  /* ---------- ledger ---------- */
+  .ledger{
+    width:100%;border-collapse:collapse;font-size:.95rem;
+    margin-top:.5rem;
+  }
+  .ledger caption{text-align:left;color:var(--ink-soft);font-size:.9rem;padding-bottom:1rem}
+  .ledger th{
+    font-family:var(--sans);font-size:.76rem;font-weight:600;color:var(--ink-soft);
+    text-align:left;padding:0 .9rem .55rem 0;border-bottom:1px solid var(--rule);
+    white-space:nowrap;
+  }
+  .ledger th.n,.ledger td.n{text-align:right;padding-right:1.4rem;white-space:nowrap}
+  .ledger td{padding:.62rem .9rem .62rem 0;border-bottom:1px solid var(--rule-soft);vertical-align:top}
+  .ledger td.n{font-family:var(--sans);font-variant-numeric:tabular-nums;font-weight:700;font-size:1.02rem}
+  .ledger tr.total td{border-bottom:2px solid var(--rule)}
+  .ledger tr.total td.n{color:var(--accent)}
+  .ledger td.src{font-family:var(--mono);font-size:.78rem;line-height:1.5;color:var(--ink-soft);word-break:break-word}
+  .ledger td.src a{color:var(--ink-soft);border-bottom-color:var(--rule-soft)}
+  .ledger td.src a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+  .ledger-note{font-size:.95rem;color:var(--ink-soft);margin-top:1.4rem}
+
+  /* ---------- commands ---------- */
+  .cmds{margin:0;padding:0;list-style:none;max-width:var(--measure)}
+  .cmds li{margin-bottom:1.5rem}
+  .cmds code{
+    display:block;font-family:var(--mono);font-size:.84rem;
+    background:var(--accent-bg);color:var(--ink);
+    padding:.6rem .8rem;border-radius:2px;margin-bottom:.45rem;
+    overflow-x:auto;white-space:pre;
+  }
+  .cmds span{font-size:.97rem;color:var(--ink-soft)}
+
+  /* ---------- caveats ---------- */
+  .caveats{border-left:2px solid var(--rule);padding-left:1.6rem;max-width:58ch}
+  .caveats p{font-size:1rem;max-width:none}
+  .caveats p:first-of-type{margin-top:0}
+
+  /* ---------- abstract ---------- */
+  .abstract p{max-width:var(--measure)}
+
+  /* ---------- files ---------- */
+  .files{margin:0;padding:0;list-style:none;
+         display:grid;gap:.1rem 2.5rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
+  .files li{padding:.6rem 0;border-top:1px solid var(--rule-soft);font-size:.95rem}
+  .files li i{display:block;font-style:normal;color:var(--ink-soft);font-size:.88rem}
+
+  footer{padding:3rem 0 4.5rem;border-top:1px solid var(--rule);
+         font-family:var(--sans);font-size:.85rem;color:var(--ink-soft)}
+  footer p{max-width:58ch;line-height:1.65}
+
+  @media (max-width:40rem){
+    body{font-size:1.02rem}
+    header{padding:3rem 0 2rem}
+    .ledger{font-size:.95rem}
+    /* stack each row so the source stays visible: hiding it would remove the point */
+    .ledger thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+    .ledger tr{display:grid;grid-template-columns:5.5ch 1fr;column-gap:.9rem;
+               padding:.7rem 0;border-bottom:1px solid var(--rule-soft)}
+    .ledger tr.total{border-bottom:2px solid var(--rule)}
+    .ledger td{border:0;padding:0}
+    .ledger td.n{text-align:right;padding-right:0;font-size:1rem;line-height:1.5}
+    .ledger td.src{grid-column:2;font-size:.74rem;padding-top:.25rem}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <h1>Investigator-Centered Real-Time IoT IDS Using ML and XAI
+    <span class="sub">A systematic survey and framework</span></h1>
+
+  <p class="byline">
+    Madhab Chandra Das, Sajid Ahmed, Qingzhong Liu<br>
+    <span>Department of Computer Science, Sam Houston State University</span>
+  </p>
+
+  <p class="status">Under review at IEEE Access. Not peer reviewed. Last updated 18 December 2026.</p>
+  <p class="status">This work has been submitted to the IEEE for possible publication. Copyright may be
+    transferred without notice, after which this version may no longer be accessible.</p>
+
+  <p class="standfirst">Real-time intrusion detection for IoT networks is well studied.
+  This survey asks a different question: can an investigator act on what these systems
+  produce?</p>
+</header>
+
+<main>
+
+<section class="wrap">
+  <h2>What the survey found</h2>
+  <p class="lede">Across 82 core studies, classified by detection method, dataset,
+  evaluation design, explanation method, forensic value and deployment context.</p>
+
+  <p class="finding">Where explanation time is measured at all, it reaches <em>8.3&nbsp;seconds</em>
+  per instance.</p>
+  <p>That is incompatible with the real-time operation these systems claim. Most studies do not
+  measure it.</p>
+
+  <ul class="audit">
+    <li><b>5</b> of the 81 core records with machine-readable text report cross-dataset evaluation.</li>
+    <li><b>3</b> evaluate explanation quality quantitatively. SHAP and LIME dominate the rest.</li>
+    <li><b>1</b> implements evidence integrity as a working component rather than a design note.</li>
+    <li><b>0</b> reviewed frameworks join evidence acquisition, provenance, detection, explanation
+        and investigator verification in one validated workflow.</li>
+  </ul>
+
+  <p style="margin-top:2rem">From those gaps the article derives a framework in which every alert is
+  bound to its timestamp, device identity, input evidence, model output, explanation and
+  preservation record, with the metrics and acceptance thresholds by which such a system should
+  be validated.</p>
+</section>
+
+<section class="wrap">
+  <h2>Every selection figure, and the file it comes from</h2>
+  <p class="lede">A systematic review is a ledger of decisions. This one is open: each figure below
+  is read back out of the evidence file beside it, not transcribed from a draft.</p>
+
+  <table class="ledger">
+    <caption>Corpus. Retrieved from IEEE Xplore, the ACM Digital Library, SpringerLink,
+      ScienceDirect, Scopus and Google Scholar, 2015 to November 2026, with backward and forward
+      citation searching.</caption>
+    <thead>
+      <tr><th class="n">Records</th><th>What it counts</th><th class="src">Source</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="n">192</td><td>Retrieved</td>
+          <td class="src"><a data-path="prisma/evidence/corpus/Survey_Paper_01_Table_1_Categorized.xlsx">Table_1_Categorized.xlsx</a></td></tr>
+      <tr><td class="n">3</td><td>Duplicates removed: two named in the source file, one found by title normalisation</td>
+          <td class="src">same file, duplicate column</td></tr>
+      <tr class="total"><td class="n">189</td><td>Retained</td><td class="src">192 − 3</td></tr>
+      <tr><td class="n">82</td><td>Core, synthesised in depth. All corpus results are computed over these.</td>
+          <td class="src">priority High</td></tr>
+      <tr><td class="n">66</td><td>Supporting</td><td class="src">priority Medium</td></tr>
+      <tr><td class="n">41</td><td>Contextual</td><td class="src">priority Low</td></tr>
+    </tbody>
+  </table>
+
+  <p class="ledger-note">82 + 66 + 41 = 189.</p>
+
+  <table class="ledger" style="margin-top:3rem">
+    <caption>Verification search, run after the corpus was assembled, across five databases.</caption>
+    <thead>
+      <tr><th class="n">Records</th><th>Step</th><th class="src">Source</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="n">13,252</td><td>Identified</td>
+          <td class="src"><a data-path="prisma/evidence/search/Search_Log_FINAL.xlsx">Search_Log_FINAL.xlsx</a></td></tr>
+      <tr><td class="n">1,024</td><td>ACM records counted but not exportable, so removed before screening</td>
+          <td class="src">search log</td></tr>
+      <tr><td class="n">5,008</td><td>Duplicates removed</td><td class="src">three passes, then manual review</td></tr>
+      <tr class="total"><td class="n">7,220</td><td>Unique records</td>
+          <td class="src"><a data-path="prisma/evidence/search/round1_export_2026-11-20/articles.ris">articles.ris</a></td></tr>
+      <tr><td class="n">6,959</td><td>Sampling frame, after removing 204 calibration records and 57 shared DOIs</td>
+          <td class="src">7,220 − 204 − 57</td></tr>
+      <tr><td class="n">300</td><td>Screened, drawn at random with seed 20261123</td>
+          <td class="src"><a data-path="scripts/draw_sample.py">draw_sample.py</a></td></tr>
+    </tbody>
+  </table>
+
+  <table class="ledger" style="margin-top:3rem">
+    <caption>Screening. Two reviewers, independently, in Rayyan blind mode, across all 300 records.</caption>
+    <thead>
+      <tr><th class="n">Value</th><th>Measure</th><th class="src">Source</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="n">84.7%</td><td>Observed agreement, 254 of 300</td>
+          <td class="src"><a data-path="prisma/evidence/screening/round3_export_2026-11-24/customizations_log.csv">customizations_log.csv</a></td></tr>
+      <tr class="total"><td class="n">0.59</td><td>Cohen's kappa, 95% CI 0.48 to 0.70</td>
+          <td class="src"><a data-path="scripts/compute_kappa.py">compute_kappa.py</a></td></tr>
+      <tr><td class="n">46</td><td>Disagreements, resolved by discussion into 34 include and 12 exclude</td>
+          <td class="src"><a data-path="prisma/evidence/screening/Disagreements_46_resolved.xlsx">Disagreements_46_resolved.xlsx</a></td></tr>
+      <tr><td class="n">86</td><td>Eligible in the sample, 28.7% (95% CI 23.5 to 33.8%)</td>
+          <td class="src">52 agreed plus 34 resolved</td></tr>
+      <tr><td class="n">1,995</td><td>Estimated eligible records in the frame, 95% CI 1,639 to 2,351</td>
+          <td class="src">28.7% of 6,959</td></tr>
+    </tbody>
+  </table>
+
+  <p class="ledger-note">Kappa is computed from the blind decisions recorded before any discussion,
+  so resolving the disagreements does not change it. Full arithmetic for every figure is in
+  <a data-path="prisma/NUMBERS.md">NUMBERS.md</a>.</p>
+</section>
+
+<section class="wrap">
+  <h2>Check the numbers yourself</h2>
+  <p class="lede">Three scripts, one dependency, no data of ours to trust. They read only the files
+  in the repository.</p>
+
+  <ul class="cmds">
+    <li><code>python3 -m pip install openpyxl</code>
+      <span>The only dependency.</span></li>
+    <li><code>python3 scripts/verify_all.py</code>
+      <span>Runs 25 checks of the figures above against the evidence files and exits non-zero if
+      any one of them fails.</span></li>
+    <li><code>python3 scripts/compute_kappa.py</code>
+      <span>Rebuilds the agreement table from the screening log and recomputes kappa.</span></li>
+    <li><code>python3 scripts/draw_sample.py</code>
+      <span>Redraws the sample from the seed. All 300 records match the ones actually screened.</span></li>
+  </ul>
+</section>
+
+<section class="wrap">
+  <h2>What this review does not claim</h2>
+  <div class="caveats">
+    <p>The corpus was assembled before the verification search was run, so that search is not a
+    complete coverage check on it. Of the 192 retrieved records, 54 appear in the search's
+    de-duplicated set. The 1,024 ACM records could not be exported, and Google Scholar, which
+    contributed to the original retrieval, was not searched again.</p>
+
+    <p>Relevance was assessed as records were retrieved rather than as a separately recorded stage,
+    so there is no intermediate exclusion count for the corpus. Figure 3 shows identification and
+    relevance assessment as one stage and says so in its caption.</p>
+
+    <p>Per-source identification counts for the corpus retrieval were not preserved, so
+    identification is reported as a single combined total.</p>
+
+    <p>The 7,220 unique records were not screened exhaustively. The corpus is a selected subset of a
+    larger eligible literature, and the article says so rather than claiming exhaustive coverage.</p>
+  </div>
+</section>
+
+<section class="wrap abstract">
+  <h2>Abstract</h2>
+  <p>Real-time intrusion detection in Internet of Things (IoT) networks is well studied, but its
+  value for digital forensic investigation remains unclear. This survey examines machine learning,
+  deep learning, federated learning and explainable artificial intelligence (XAI) approaches to IoT
+  intrusion detection from the perspective of the investigator who must act on an alert. Following
+  the PRISMA 2020 reporting structure, we screened 189 unique records published between 2015 and
+  November 2026 and synthesized 82 core studies in depth. Each core study was classified by
+  detection method, dataset and evidence source, evaluation design, explanation method, forensic
+  value and deployment context.</p>
+
+  <p>The results show a consistent gap between detection performance and forensic usefulness. A
+  full-text audit of the 81 core records with machine-readable text shows that five report
+  cross-dataset evaluation, three evaluate explanation quality quantitatively, and one implements
+  evidence integrity as a working component. SHAP and LIME dominate explanation practice, and where
+  explanation time is measured at all it reaches 8.3&nbsp;s per instance, which is incompatible with
+  the real-time operation these systems claim. No reviewed forensic framework integrates timely
+  evidence acquisition, preserved provenance, detection, explanation and investigator verification
+  within one validated workflow.</p>
+
+  <p>From these gaps we derive an investigator-centered framework in which every alert is bound to
+  its timestamp, device identity, input evidence, model output, explanation and preservation record,
+  and we set out the metrics and acceptance thresholds by which such a system should be validated.</p>
+</section>
+
+<section class="wrap">
+  <h2>In the repository</h2>
+  <p class="lede">Manuscript source, figures, and the evidence behind every figure above.</p>
+  <ul class="files">
+    <li><a data-path="manuscript">manuscript</a>
+      <i>LaTeX source, bibliography, figures</i></li>
+    <li><a data-path="prisma">prisma</a>
+      <i>PRISMA text, Figure 3, and NUMBERS.md</i></li>
+    <li><a data-path="prisma/evidence">prisma/evidence</a>
+      <i>Search log, exported records, screening logs, resolutions</i></li>
+    <li><a data-path="scripts">scripts</a>
+      <i>The three verification scripts</i></li>
+  </ul>
+  <p style="margin-top:2rem">The screening logs carry <code>reviewer_A</code> and
+  <code>reviewer_B</code> in place of the reviewers' email addresses. The resolution sheet names
+  them, because the two reviewers are the first two authors. Abstracts are stripped from the
+  exported record tables and the raw database exports are not redistributed, because that text is
+  the publishers'. Titles, authors,
+  DOIs and venues are kept, so the search and the de-duplication can still be checked. The full
+  exports are held by the authors and can be supplied to editors or reviewers on request.</p>
+  <p>Building the PDF also needs <code>ieeeaccess.cls</code> from the IEEE Access author template,
+  which is not redistributed here.</p>
+</section>
+
+</main>
+
+<footer class="wrap">
+  <p>Correspondence: <a href="mailto:mxd147@shsu.edu">mxd147@shsu.edu</a></p>
+  <p>Not yet published. Please do not cite this page or the repository as a published work. No
+  license has been chosen yet, so all rights are reserved and the contents are provided for review
+  and verification only.</p>
+</footer>
+
+<script>
+  /* Set this to your repository once, after you create it on GitHub. */
+  var REPO = "https://github.com/MadhabCD/iot-ids-survey";
+
+  (function () {
+    var base = REPO.replace(/\/+$/, "") + "/blob/main/";
+    document.querySelectorAll("a[data-path]").forEach(function (a) {
+      var p = a.getAttribute("data-path");
+      a.href = /\.[a-z0-9]+$/i.test(p) ? base + p : base.replace("/blob/", "/tree/") + p;
+    });
+  })();
+</script>
+
+</body>
+</html>

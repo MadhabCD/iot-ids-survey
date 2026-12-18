@@ -1,0 +1,71 @@
+% ======================================================================
+% Fig. 3 — PRISMA flow, TikZ সংস্করণ
+% এটি সরাসরি .tex-এ বসালে figure vector থাকবে, font paper থেকেই আসবে,
+% আর আলাদা ছবি ফাইল লাগবে না। dpi বা font embedding-এর সমস্যা হবে না।
+%
+% preamble-এ (\begin{document}-এর আগে) একবার যোগ করুন:
+%     \usepackage{tikz}
+%     \usetikzlibrary{arrows.meta,positioning,calc}
+%
+% তারপর পুরনো figure block-টি এই block দিয়ে বদলে দিন।
+% ======================================================================
+
+\begin{figure}[!t]
+\centering
+\begin{tikzpicture}[
+  font=\fontsize{7}{8.4}\selectfont,
+  ar/.style={-{Latex[length=1.5mm,width=1.1mm]},semithick}
+]
+\def\W{3.35in}
+\def\T{1.03in}
+\tikzset{
+  bx/.style={draw,semithick,rounded corners=1.5pt,align=left,
+             inner xsep=4pt,inner ysep=3.5pt,text width=\W},
+  tr/.style={draw,semithick,rounded corners=1.5pt,align=center,
+             inner xsep=2pt,inner ysep=3.5pt,text width=\T}
+}
+\node[bx] (id)
+ {\textbf{Records identified and assessed for}\\
+  \textbf{relevance during retrieval}\hfill\textbf{$n\,{=}\,192$}\\[2pt]
+  IEEE Xplore, ACM Digital Library, SpringerLink,
+  ScienceDirect, Scopus, Google Scholar, and backward
+  and forward citation searching};
+\node[bx,below=5mm of id] (dup)
+ {\textbf{Duplicate records removed}\hfill\textbf{$n\,{=}\,2$}};
+\node[bx,below=5mm of dup] (ret)
+ {\textbf{Records retained for synthesis}\hfill\textbf{$n\,{=}\,189$}};
+\draw[ar] (id) -- (dup);
+\draw[ar] (dup) -- (ret);
+
+\coordinate (L) at ($(ret.south west)+(0.52in,0)$);
+\coordinate (C) at (ret.south);
+\coordinate (R) at ($(ret.south east)-(0.52in,0)$);
+\node[tr,below=9mm of L,anchor=north] (core) {\textbf{Core synthesis}\\$n\,{=}\,82$};
+\node[tr,below=9mm of C,anchor=north] (sup)  {\textbf{Supporting}\\$n\,{=}\,66$};
+\node[tr,below=9mm of R,anchor=north] (ctx)  {\textbf{Contextual}\\$n\,{=}\,41$};
+\coordinate (bus) at ($(ret.south)+(0,-4.5mm)$);
+\draw[semithick] (ret.south) -- (bus);
+\draw[semithick] (core.north |- bus) -- (ctx.north |- bus);
+\draw[ar] (core.north |- bus) -- (core.north);
+\draw[ar] (sup.north  |- bus) -- (sup.north);
+\draw[ar] (ctx.north  |- bus) -- (ctx.north);
+\end{tikzpicture}
+\caption{Identification, duplicate removal and synthesis roles for the
+review corpus. Relevance to the research questions was assessed as records
+were retrieved, so identification and relevance assessment are shown as one
+stage; the review therefore reports no separate screening-stage exclusion
+count. Per-database identification counts were not preserved and are
+reported as a single combined total.}
+\label{fig:prisma}
+\end{figure}
+
+% ======================================================================
+% বিকল্প: TikZ ব্যবহার না করতে চাইলে fig3_prisma_final.pdf ব্যবহার করুন
+%
+% \begin{figure}[!t]
+% \centering
+% \includegraphics[width=\columnwidth]{figs/fig3_prisma_final}
+% \caption{... উপরের caption-টিই ...}
+% \label{fig:prisma}
+% \end{figure}
+% ======================================================================

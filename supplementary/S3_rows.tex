@@ -1,0 +1,17 @@
+Table 6 & Category & Classification label carried by the record in the review database. Each core record carries exactly one label, so the six rows partition the 82 core records. & 82 core records \\
+Table 6 & n & Count of core records holding that label. & 82 core records \\
+Table 6 & \textbackslash\{\}\% of 82 & n divided by 82, rounded to the nearest integer. & 82 core records \\
+Table 7 & SHAP & Record counts under \emph{names} when the string ``SHAP'' or ``Shapley'' appears anywhere in its full text. & 81 core records \\
+Table 7 & LIME & As above for ``LIME'' or ``local interpretable model-agnostic''. & 81 core records \\
+Table 7 & Attention-based explanation & As above for ``attention'' used to explain a prediction, not merely as a model layer. Hits were read to apply that distinction. & 81 core records \\
+Table 7 & Grad-CAM & As above for ``Grad-CAM'' or ``gradient-weighted class activation''. & 81 core records \\
+Table 7 & DeepLIFT & As above for ``DeepLIFT''. & 81 core records \\
+Table 7 & Integrated Gradients & As above for ``integrated gradients''. & 81 core records \\
+Table 7 & Counterfactual explanation & As above for ``counterfactual'' used of an explanation. & 81 core records \\
+Table 7 & Anchors & As above for ``Anchors'' used as the explanation method of Ribeiro \emph{et al.} & 81 core records \\
+Table 7 & Applies Anchors or counterfactual explanation & Record counts only when the method is part of the study's own pipeline, not its discussion of other work. Every hit from the two rows above was read in full to decide this. & 81 core records \\
+Table 7 & Evaluates explanation quality quantitatively & Record counts when it reports a numerical fidelity, faithfulness or stability score for its own explanations. Visual inspection or a qualitative claim does not count. & 81 core records \\
+Table 7 & Reports explanation generation time & Record counts when it reports a time or latency figure for producing an explanation, as distinct from model inference time. & 81 core records \\
+Table 7 & Reports any timing or resource measurement & Record counts when it reports any latency, throughput, memory or energy measurement. & 81 core records \\
+Table 7 & Reports cross-dataset evaluation & Record counts when a model trained on one dataset is evaluated on a different dataset. Train/test splits of one dataset do not count. & 81 core records \\
+Table 7 & Implements evidence integrity & Record counts when hashing, signing or a chain-of-custody record is implemented as a working component, not described as future work or a design note. & 81 core records \\

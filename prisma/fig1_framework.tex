@@ -1,0 +1,129 @@
+% ======================================================================
+% Fig. 1 — Investigator-centric real-time IoT forensic framework
+% Vector redraw of the raster original. Two-column width (7.0 in).
+% Content is unchanged: the same nine stages, three tiers, feedback loop
+% and evidence repository as the PNG it replaces.
+% ======================================================================
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+\definecolor{ink}{HTML}{1B2430}
+\definecolor{rule}{HTML}{8E9AA3}
+\definecolor{tierA}{HTML}{EAF0FB}
+\definecolor{tierB}{HTML}{FDF4DF}
+\definecolor{tierC}{HTML}{E9F5EC}
+\definecolor{keyA}{HTML}{CFE0F7}
+\definecolor{keyB}{HTML}{F8E6B6}
+\definecolor{keyC}{HTML}{CBE8D4}
+\definecolor{accG}{HTML}{1F6F44}
+\definecolor{accO}{HTML}{A8651B}
+\definecolor{accP}{HTML}{5B2D8E}
+\definecolor{repF}{HTML}{F3ECFA}
+\definecolor{bodyC}{HTML}{3A3A3A}
+
+\newcommand{\badge}[1]{{\setlength{\fboxsep}{1.7pt}%
+  \colorbox{ink}{\color{white}\fontsize{6.6}{7}\bfseries\selectfont #1}}}
+\newcommand{\hdt}[1]{{\fontsize{7.4}{8.4}\bfseries\selectfont\color{ink}#1}}
+\newcommand{\bdt}[1]{{\fontsize{6.6}{7.8}\selectfont\color{bodyC}#1}}
+
+\begin{document}
+\begin{tikzpicture}[
+  x=1in,y=1in,
+  font=\fontsize{7}{8.2}\selectfont,
+  tier/.style={draw=rule,thin,rounded corners=3pt,anchor=north west,inner sep=0pt,
+               minimum width=6.94in,minimum height=0.78in},
+  key/.style={draw=rule,thin,rounded corners=2.5pt,anchor=north west,align=center,
+              text width=0.62in,minimum height=0.62in,inner sep=3pt,
+              font=\fontsize{6.8}{8}\bfseries\selectfont},
+  box/.style={draw=ink,semithick,rounded corners=2.5pt,fill=white,anchor=north west,
+              text width=1.72in,minimum height=0.62in,inner xsep=5pt,inner ysep=4pt,
+              align=left},
+  num/.style={fill=ink,text=white,rounded corners=1.5pt,inner xsep=3pt,inner ysep=1.5pt,
+              font=\fontsize{6.6}{7}\bfseries\selectfont},
+  hd/.style={font=\fontsize{7.4}{8.4}\bfseries\selectfont,text=ink},
+  bd/.style={font=\fontsize{6.6}{7.8}\selectfont,text=bodyC},
+  ar/.style={-{Latex[length=2mm,width=1.5mm]},semithick,draw=ink},
+  arp/.style={-{Latex[length=2mm,width=1.5mm]},semithick,draw=accP}
+]
+
+\def\CA{0.75}   % column x positions for the three boxes
+\def\CB{2.886}
+\def\CC{5.022}
+
+%% ===================== heading =====================
+\node[anchor=north,font=\fontsize{11}{13}\bfseries\selectfont,text=ink]
+   at (3.47,0) {Investigator-Centric Real-Time IoT Forensic Framework};
+\node[anchor=north,font=\fontsize{7.6}{9}\selectfont,text=bodyC]
+   at (3.47,-0.20) {A forensic-ready workflow for explainable IoT intrusion detection and evidence-driven response};
+\node[anchor=north,draw=accG,thin,rounded corners=2.5pt,fill=tierC,
+      inner xsep=7pt,inner ysep=3.5pt,text=accG,
+      font=\fontsize{7.6}{9}\bfseries\selectfont] at (3.47,-0.36)
+   {AI alert + explanation + preserved evidence = forensic decision support};
+
+%% ===================== tier A =====================
+\node[tier,fill=tierA] at (0,-0.58) {};
+\node[key,fill=keyA] at (0.06,-0.66) {A\\[3pt]\fontsize{6.4}{7.4}\selectfont Evidence\\Acquisition};
+\node[box] (a1) at (\CA,-0.66)
+  {\badge{1}~\hdt{IoT/IIoT Sources}\\[3pt] \bdt{Sensors, cameras, gateways, controllers and smart devices}};
+\node[box] (a2) at (\CB,-0.66)
+  {\badge{2}~\hdt{Live Evidence Capture}\\[3pt] \bdt{PCAP, flow logs, DNS, DHCP, gateway logs and device events}};
+\node[box] (a3) at (\CC,-0.66)
+  {\badge{3}~\hdt{Feature and Artifact Indexing}\\[3pt] \bdt{Timing, packet volume, byte rate, protocol behavior and device ID}};
+\draw[ar] (a1) -- (a2);
+\draw[ar] (a2) -- (a3);
+
+%% ===================== tier B =====================
+\node[tier,fill=tierB] at (0,-1.46) {};
+\node[key,fill=keyB] at (0.06,-1.54) {B\\[3pt]\fontsize{6.4}{7.4}\selectfont AI Detection\\and XAI};
+\node[box] (b6) at (\CA,-1.54)
+  {\badge{6}~\hdt{Trust and Reliability Gate}\\[3pt] \bdt{Calibration, false-positive review and explanation stability}};
+\node[box] (b5) at (\CB,-1.54)
+  {\badge{5}~\hdt{XAI Explanation Layer}\\[3pt] \bdt{SHAP, LIME, local explanation and global feature contribution}};
+\node[box] (b4) at (\CC,-1.54)
+  {\badge{4}~\hdt{ML/DL Detection}\\[3pt] \bdt{Risk score, attack label, confidence score and model version}};
+\draw[ar] (b4) -- (b5);
+\draw[ar] (b5) -- (b6);
+\draw[ar] (a3.south) -- (b4.north);
+
+%% ===================== tier C =====================
+\node[tier,fill=tierC] at (0,-2.34) {};
+\node[key,fill=keyC] at (0.06,-2.42) {C\\[3pt]\fontsize{6.4}{7.4}\selectfont Forensic\\Decision};
+\node[box] (c7) at (\CA,-2.42)
+  {\badge{7}~\hdt{Forensic Interpretation}\\[3pt] \bdt{Map explanations to PCAP, logs, timeline and device behavior}};
+\node[box] (c8) at (\CB,-2.42)
+  {\badge{8}~\hdt{Investigator Decision Support}\\[3pt] \bdt{Prioritize alerts, verify evidence and select response action}};
+\node[box] (c9) at (\CC,-2.42)
+  {\badge{9}~\hdt{Response and Case Reporting}\\[3pt] \bdt{Containment, preservation, recovery, report and chain of custody}};
+\draw[ar] (c7) -- (c8);
+\draw[ar] (c8) -- (c9);
+\draw[ar] (b6.south) -- (c7.north);
+
+%% ============ feedback loop + evidence repository ============
+
+\node[draw=accP,semithick,rounded corners=3pt,fill=repF,anchor=north west,
+      minimum width=6.50in,align=center,inner ysep=5pt] (rep) at (0.22,-3.49)
+      {{\fontsize{9}{11}\bfseries\selectfont\color{accP} Forensic Evidence Repository}\\[2pt]
+       {\fontsize{7}{8.4}\selectfont\color{accP} timestamps \textbar{} hashes \textbar{} raw artifacts \textbar{} extracted
+        features \textbar{} model outputs \textbar{} XAI explanations \textbar{} analyst notes}};
+
+% evidence flows straight from capture to the repository
+\draw[arp] (a2.south) -- ++(0,-0.055) -| (2.7475,-3.22) --
+           (2.7475,-3.49);
+% and from case reporting back down to the repository
+\draw[arp] (c9.south) -- ($(c9.south|-rep.north)$);
+
+\node[draw=accO,thin,rounded corners=2.5pt,fill=tierB,anchor=north,
+      inner xsep=6pt,inner ysep=3pt,text=accO,font=\fontsize{7}{8.4}\selectfont]
+      (fb) at (3.47,-3.22)
+      {Investigator feedback loop: threshold tuning, rule refinement and model update};
+
+\node[anchor=north west,font=\fontsize{6.6}{8}\selectfont,text=bodyC]
+      at (0.22,-4.00)
+  {Note: ML/DL and XAI outputs are decision-support leads. Final findings require
+   investigator verification and preserved evidence.};
+
+\end{tikzpicture}
+\end{document}

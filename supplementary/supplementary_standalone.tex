@@ -1,0 +1,460 @@
+% ======================================================================
+% Supplementary material for
+%   Investigator-Centered Real-Time IoT IDS Using ML and XAI:
+%   A Systematic Survey and Framework
+%
+% Tables S1, S2 and S3, as referenced in the article.
+% Compile with: pdflatex supplementary.tex   (twice, for the page refs)
+% Self-contained: all table rows are inline, so this is the only file needed.
+% ======================================================================
+\documentclass[10pt]{article}
+\usepackage[letterpaper,margin=0.9in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\usepackage{longtable,booktabs,array,ragged2e}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}\fancyhf{}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancyhead[L]{\footnotesize Das \textit{et al.}: Investigator-Centered Real-Time IoT IDS --- Supplementary Material}
+\fancyfoot[C]{\footnotesize S\thepage}
+\setlength{\LTcapwidth}{\textwidth}
+\renewcommand{\arraystretch}{1.15}
+
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+
+\begin{document}
+
+\begin{center}
+{\large\bfseries Supplementary Material}\\[4pt]
+{\bfseries Investigator-Centered Real-Time IoT IDS Using ML and XAI:\\
+A Systematic Survey and Framework}\\[4pt]
+Madhab Chandra Das, Sajid Ahmed, Qingzhong Liu\\
+Department of Computer Science, Sam Houston State University
+\end{center}
+
+\vspace{6pt}
+\noindent This document contains the three supplementary tables referenced in the
+article. Table~S1 lists the classified corpus. Table~S2 maps the core records to
+the sections they support. Table~S3 records the extraction field and counting rule
+behind every figure in Tables~6 and~7 of the article.
+
+\vspace{4pt}
+\noindent All three tables are generated from the review database
+(\texttt{Survey\_Paper\_01\_Table\_1\_Categorized.xlsx}), which is included in the
+replication package together with the scripts that reproduce every count reported
+in the article.
+
+\vspace{10pt}
+
+% ======================================================================
+\section*{Table S1. The classified corpus}
+\addcontentsline{toc}{section}{Table S1}
+
+\noindent The 189 records retained after duplicate removal, with the
+classification label each carries and its role in the synthesis. Three further
+records retrieved during the search were duplicates of records already held and
+are not listed. Core records are synthesized in depth and carry all corpus-level
+results; supporting records inform the narrative; contextual records provide
+background. Counts by role: 82 core, 66 supporting, 41 contextual.
+
+\vspace{4pt}
+{\footnotesize
+\begin{longtable}{@{}r L{7.4cm} L{4.5cm} l@{}}
+\toprule
+\textbf{ID} & \textbf{Record} & \textbf{Classification} & \textbf{Role} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Record} & \textbf{Classification} & \textbf{Role} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{\footnotesize\itshape continued on the next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+1 & A Comprehensive Analysis of Explainable AI for MalwareHunting & IoT Forensics Survey / Review & Supporting \\
+2 & A computational framework for IoT security integrating deep learning-based semantic algorithms for real-time threat response & IoT Security Background & Contextual \\
+3 & AI Enhanced Digital Forensics Automated Techniques for Efficient Investigation and Evidence Collection & Digital Forensics Automation / AI & Supporting \\
+4 & A Multi-Protocol Explainable AI-Based Framework for Real-Time IoT Forensics & XAI-based IoT / Network Forensics & Core \\
+5 & Digital Forensics for E-IoT Devices in Smart Cities & IoT Forensics Frameworks & Supporting \\
+6 & Forensic Analysis on Internet of Things (IoT) Device Using Machine-to-Machine (M2M) Framework & IoT Forensics Frameworks & Supporting \\
+7 & GeoForensic-AI A Lightweight and Explainable Forensic AI Framework for Modern Digital Ecosystems & XAI-based IoT / Network Forensics & Core \\
+8 & IoT Cloud Security Review A Case Study Approach UsingEmerging Consumer-oriented Applications & IoT Forensics Survey / Review & Supporting \\
+9 & IoT Forensics Current Perspectives and Future Directions & IoT Forensics Survey / Review & Supporting \\
+10 & IoT-CAD A comprehensive Digital Forensics dataset for AI-based Cyberattack Attribution Detection methods in IoT environments & Datasets / Benchmark Papers & Core \\
+11 & Machine Learning-Based Non-Intrusive Digital Forensic Service for Smart Homes & IoT Forensics Frameworks & Supporting \\
+12 & Real-Time Detection of Cybercrime and Digital Forensics Automation Using AI-Based Legal Evidence Collection and Preservation Mechanisms (1) & Digital Forensics Automation / AI & Supporting \\
+14 & Survey on Explainable AI for Traditional Machine Learning and Domains & IoT Forensics Survey / Review & Supporting \\
+15 & Temporal Intelligence in AI-Enhanced Cyber Forensics using Time-Based Analysis for Proactive Threat Detection & Digital Forensics Automation / AI & Supporting \\
+16 & Toward Intelligent Monitoring in IoT AI Applications for Real-Time Analysis and Prediction & IoT Security Background & Contextual \\
+17 & Trustworthy Adaptive AI for Real-Time Intrusion Detection in Industrial IoT Security & IoT Intrusion / Botnet Detection & Supporting \\
+18 & User Compliance and Awareness towards Persuasive XAIInvestigating the Rhetorical Layer of LLM-generatedExplanations & Explainable AI Background & Contextual \\
+19 & A LOGIC-BASED NETWORK FORENSIC MODEL FOR EVIDENCE ANALYSIS & Digital / Network Forensics Background & Contextual \\
+20 & A Probabilistic Network Forensic Model for Evidence Analysis & Digital / Network Forensics Background & Contextual \\
+21 & A Comprehensive Analysis of Network Intrusion Detection in Internet of Things and Wireless Networks & Survey / Review Papers & Supporting \\
+23 & Network Intrusion Datasets A Survey, Limitations, and Recommendations & Datasets / Benchmark Papers & Core \\
+24 & A Comparative Analysis of Machine Learning Techniques forBotnet Detection & IoT Intrusion Detection (ML-based) & Core \\
+25 & A Comparison of Stream Mining Algorithmson Botnet Detection & IoT Intrusion / Botnet Detection & Supporting \\
+26 & A deep learning anomaly detection frameworkwith explainability and robustness & IoT Intrusion Detection (DL-based) & Core \\
+27 & A Federated Learning based Botnet Detection Method forIndustrial Internet of Things & Federated Learning for IoT IDS & Core \\
+28 & A Graph-based Intrusion Detection System for MQTT-basedIoT Networks & IoT Intrusion Detection (DL-based) & Core \\
+29 & A Hybrid Monitoring Framework for Anomaly Detection in SmartHome IoT Devices & IoT Intrusion / Botnet Detection & Supporting \\
+30 & A Review on IoT Botnet & Survey / Review Papers & Supporting \\
+31 & A Survey on Botnets Attack Detection Utilizing Machine andDeep Learning Models & Survey / Review Papers & Supporting \\
+32 & An Explainable AI-based Network Intrusion Detection System forBotnet Attacks & Explainable AI for Intrusion Detection & Core \\
+33 & An IoT Botnet Prediction Model Using Frequency basedDependency Graph Proof-of-concept & IoT Intrusion Detection (DL-based) & Core \\
+34 & Anomaly Detection in Internet of Things Based on Logs UsingMachine Learning and Deep Learning Techniques & IoT Intrusion Detection (DL-based) & Core \\
+35 & Anomaly Detection of IoT traffic Based on LSTM and AttentionMechanism & IoT Intrusion Detection (DL-based) & Core \\
+36 & BOND Efficient and Frugal DL Model Co-design for Botnetdetection on IoT Gateways & IoT Intrusion / Botnet Detection & Supporting \\
+37 & Botnet Detection in the Internet of Things through All-in-oneDeep Autoencoding & IoT Intrusion / Botnet Detection & Supporting \\
+38 & Build a malware detection software for IOT network UsingMachine learning & IoT Intrusion Detection (ML-based) & Core \\
+39 & Classification of Botnet Attacks in IoT Using a ConvolutionalNeural Network & IoT Intrusion Detection (DL-based) & Core \\
+40 & Collaborative Botnet Detection in Heterogeneous Devices ofInternet of Things using Federated Deep Learning & Federated Learning for IoT IDS & Core \\
+41 & Comparison of Multiple Feature Selection Techniques forMachine Learning-Based Detection of IoT Attacks & IoT Security Background & Contextual \\
+42 & Data-driven Curation, Learning and Analysis for InferringEvolving IoT Botnets in the Wild & IoT Intrusion / Botnet Detection & Supporting \\
+43 & DeepPower Non-intrusive and Deep Learning-based Detectionof IoT Malware Using Power Side Channels & IoT Intrusion Detection (DL-based) & Core \\
+44 & Design of botnet security control based on a dynamic keyencryption communication mechanism & IoT Intrusion / Botnet Detection & Supporting \\
+45 & Detect-IoT A Comparative Analysis of Machine LearningAlgorithms for Detecting Compromised IoT Devices & IoT Security Background & Contextual \\
+46 & Detection of IoT Botnet Based on Convolutional Neural Networkand Linear Support Vector Machine & IoT Intrusion Detection (DL-based) & Core \\
+47 & Efficient Scanning Activity Detection in IoT Networks UsingEnsemble Learning & IoT Intrusion Detection (ML-based) & Core \\
+48 & Ensemble Learning Techniques for the Detection of IoT Botnets & IoT Intrusion Detection (ML-based) & Core \\
+49 & FL4IoT IoT Device Fingerprinting and Identification UsingFederated Learning & IoT Security Background & Contextual \\
+50 & Hybrid Feature Selection for Efficient Detection of DDoS Attacksin IoT & IoT Intrusion Detection (ML-based) & Core \\
+51 & Improving Robustness in IoT Malware Detection throughExecution Order Analysis & IoT Intrusion / Botnet Detection & Supporting \\
+52 & Machine Learning Algorithms on Botnet Traffic Ensembleand Simple Algorithms & IoT Intrusion Detection (ML-based) & Core \\
+53 & Machine Learning Approaches for Botnet Detection in NetworkTraffic & IoT Intrusion Detection (ML-based) & Core \\
+54 & Machine Learning based Intrusion Detection System for IoTApplications using Explainable AI & Explainable AI for Intrusion Detection & Core \\
+55 & Machine Learning for Botnet Detection An Optimized FeatureSelection Approach & IoT Intrusion Detection (ML-based) & Core \\
+56 & Machine Learning for Intrusion Detection Stream ClassificationGuided by Clustering for Sustainable Security in IoT & IoT Intrusion Detection (ML-based) & Core \\
+57 & Machine Learning-Enabled IoT Security Open Issues andChallenges Under Advanced Persistent Threats & IoT Security Background & Contextual \\
+58 & Malware Detection in Internet of Things Devices Based onAssociation Models & IoT Intrusion / Botnet Detection & Supporting \\
+59 & MaMIoT Manipulation of Energy Market Leveraging HighWaage IoT Botnets & IoT Intrusion / Botnet Detection & Supporting \\
+60 & Mitigating IoT Botnet DDoS Attacks through MUD and eBPFbased Traffic Filtering & IoT Intrusion / Botnet Detection & Supporting \\
+61 & SIURU A Framework for Machine Learning Based AnomalyDetection in IoT Network Traffic & IoT Intrusion Detection (ML-based) & Core \\
+62 & Supervised Detection of IoT Botnet Attacks & IoT Intrusion / Botnet Detection & Supporting \\
+63 & Toward an approach using graph-theoretic for IoT botnetdetection & IoT Intrusion Detection (DL-based) & Core \\
+64 & Toward Enhancing Privacy Preservation of a FederatedLearning CNN Intrusion Detection System in IoT Methodand Empirical Study & Federated Learning for IoT IDS & Core \\
+65 & Towards a rooted subgraph classifierfor IoT botnet detection & IoT Intrusion Detection (DL-based) & Core \\
+66 & A Comparative Study of IDS-Based Deep Learning Models for IoTNetwork & Federated Learning for IoT IDS & Core \\
+67 & A Federated Learning Framework with Self-Attention and DeepReinforcement Learning for IoT Intrusion Detection & Federated Learning for IoT IDS & Core \\
+68 & A Federated Learning-Based Approach for IoT Malware Detection & Federated Learning for IoT IDS & Core \\
+69 & A Lightweight Network Intrusion Detection Method Based onProtocol-Aware Dynamic Inverted Residuals and aSliding-Window Multi-Batch Self-Knowledge Distillation & Federated Learning for IoT IDS & Core \\
+70 & A Real-Time Profiling Method to Detect Atacks on IoT NetworksUsing LSTM and 1-DCNN & IoT Security Background & Contextual \\
+71 & A Survey on IoTLLM Integration for Smart Cities Intelligence,Security, and Sustainability & Survey / Review Papers & Supporting \\
+72 & A-THENA Early Intrusion Detection for IoT with Time-Aware HybridEncoding and Network-Specific Augmentation & Federated Learning for IoT IDS & Core \\
+73 & Adaptive Privacy-Security Orchestration Framework inDistributed Contextual Intelligence Systems for IoT & IoT Security Background & Contextual \\
+74 & Adversarial Machine Learning in IoT Security AComprehensive Survey & Survey / Review Papers & Supporting \\
+75 & AI-Enabled IoT Security A Survey on Advances, Challenges, andCross-Domain Collaborative Frameworks & Survey / Review Papers & Supporting \\
+76 & An Adaptive CGAN-Enhanced Federated Learning Model forIntrusion Detection in IoT & Federated Learning for IoT IDS & Core \\
+77 & An interpretable IoT intrusion detection method based on a hybrid deep learning model & Explainable AI for Intrusion Detection & Core \\
+78 & Blockchain-Based Federated Learning for Securing Internetof Things A Comprehensive Survey & Survey / Review Papers & Supporting \\
+79 & Bringing IoT Intrusion Detection to the Edge & Federated Learning for IoT IDS & Core \\
+80 & Deep Learning for IoT Intrusion Detection based on LSTMs-AE & Federated Learning for IoT IDS & Core \\
+81 & Distributed and Collaborative Lightweight Edge Federated Learningfor IoT Zombie Devices Detection & IoT Security Background & Contextual \\
+82 & Efficient Intrusion Detection on Edge-IoT with Shallow-DeepHybrid Fusion Neural Networks & Federated Learning for IoT IDS & Core \\
+83 & Evaluating Machine Learning Methods for Intrusion Detectionin IoT & Federated Learning for IoT IDS & Core \\
+84 & Evaluation of Thermal Stress on IoT-based Federated Learning & IoT Security Background & Contextual \\
+85 & Federated Deep Learning Models for Intrusion Detection in IoT & Federated Learning for IoT IDS & Core \\
+86 & Federated In-Network Machine Learning forPrivacy-Preserving IoT Traffic Analysis & IoT Security Background & Contextual \\
+87 & Federated Learning-Based Anomaly Detection with Isolation Forest in the IoT-Edge Continuum & Federated Learning for IoT IDS & Core \\
+88 & FL-DABE-BC A Privacy-Enhanced Decentralized Authenticationand Secure Communication Framework for FL in IoT-EnabledSmart Cities & IoT Security Background & Contextual \\
+89 & Human Immune System Inspired Security for Federated Learning-Empowered Internet of Things & IoT Security Background & Contextual \\
+90 & IEDL-IDS An Image-Enhanced Encoder-Based Deep LearningScheme for Intrusion Detection Systems & Federated Learning for IoT IDS & Core \\
+91 & Intrusion Detection System Focused on Deep Learning for MobileIoT Networks & Federated Learning for IoT IDS & Core \\
+92 & LNNIDS A Hybrid Liquid Neural Network based IDS forKnown and Unknown IoT Attacks & Federated Learning for IoT IDS & Core \\
+93 & PCAP-Backdoor Backdoor Generator in Network Traffic for IntrusionDetection Systems & Federated Learning for IoT IDS & Core \\
+94 & Poster Abstract Deep Learning driven Anomaly based IntrusionDetection System for IoT & IoT Security Background & Contextual \\
+95 & Quantum-safe Federated Learning Framework for CyberThreat Detection in 5G-enabled IoT Ecosystems & Federated Learning for IoT IDS & Core \\
+96 & Realization for Implementing Federated Learning BasedIntrusion Detection with Non-IID IoT Datasets & Datasets / Benchmark Papers & Core \\
+97 & Revolutionizing IoT Security A Blockchain and Federated Learning-Based Anomaly Detection System & Federated Learning for IoT IDS & Core \\
+98 & sSecure Net A Hybrid CNN-LSTM-based Intrusion DetectionSystem for Securing IoT Networks & Federated Learning for IoT IDS & Core \\
+99 & Study for Integrating IoT-IDS Datasets Machine and DeepLearning for Secure IoT Network System & Datasets / Benchmark Papers & Core \\
+100 & Study of Deep Learning Architectures for Network IntrusionDetection & General AI / Security Background & Contextual \\
+101 & Toward Deep Learning based Intrusion Detection System ASurvey & Survey / Review Papers & Supporting \\
+102 & Enhanced Intrusion Detection for IoT Networks Using Machine Learning Approach & IoT Intrusion Detection (ML-based) & Core \\
+103 & Intrusion Detection in IoT and IIoT Comparing Lightweight Machine Learning Techniques Using TON IoT WUSTL-IIOT-2021 and EdgeIIoTset Datasets & Datasets / Benchmark Papers & Core \\
+104 & Optimizing IoT intrusion detection system feature selection versus feature extraction in machine learning & IoT Intrusion Detection (ML-based) & Core \\
+105 & Optimizing IoT Intrusion Detection Using Balanced Class Distribution, Feature Selection, and Ensemble Machine Learning Techniques & IoT Intrusion Detection (ML-based) & Core \\
+106 & A versatile XAI-based framework for efficient and explainable intrusion detection systems & Explainable AI for Intrusion Detection & Core \\
+107 & An explainable and robust ensemble-based framework for malware detection & Explainable AI for Intrusion Detection & Core \\
+108 & An Explainable AI Framework for Intrusion Detection Using SHAP and LIME & Explainable AI for Intrusion Detection & Core \\
+109 & E-XAI Evaluating Black-Box Explainable AI Frameworks for Network Intrusion Detection & Explainable AI for Intrusion Detection & Core \\
+110 & EVALUATING EXPLAINABLE AI FOR DEEP LEARNING-BASED & Explainable AI Background & Contextual \\
+111 & Evaluating machine learning-based intrusion detection systems with explainable AI enhancing transparency and interpretability & Explainable AI for Intrusion Detection & Core \\
+112 & Explainable AI and Random Forest based reliable intrusion detection system & Explainable AI for Intrusion Detection & Core \\
+113 & Explainable AI for Forensic Analysis A Comparative Study of SHAP and LIME in Intrusion Detection Models & XAI-based IoT / Network Forensics & Core \\
+114 & Explainable AI-driven intrusion detection for securing IoT-enabled autonomous transportation systems & Explainable AI for Intrusion Detection & Core \\
+115 & Explainable artificial intelligence for botnet detection in internet of things & Explainable AI for Intrusion Detection & Core \\
+116 & Explainable digital forensics AI Towards mitigating distrust in AIbased digital forensics analysis using interpretable models & XAI-based IoT / Network Forensics & Core \\
+117 & Explainable AI for Intrusion Detection Systems LIME and SHAP Applicability on Multi-Layer Perceptron & Explainable AI for Intrusion Detection & Core \\
+118 & Explainable Artificial Intelligence for Resilient Security Applications in the Internet of Things & Explainable AI for Intrusion Detection & Core \\
+119 & False Positive Identification in Intrusion DetectionUsing XAI & Explainable AI for Intrusion Detection & Core \\
+120 & Forensics and security issues in the Internet of Things & IoT Forensics Frameworks & Supporting \\
+121 & L-xaids A LIME-based eXplainable AI framework for intrusion detection systems & Explainable AI for Intrusion Detection & Core \\
+122 & Network Forensics using Deep Q-Networks and Explainable Artificial Intelligence & XAI-based IoT / Network Forensics & Core \\
+123 & Review of eXplainable artificial intelligence for cybersecurity systems & Survey / Review Papers & Supporting \\
+124 & WIREs Forensic Science - 2021 - Hall - Explainable artificial intelligence for digital forensics & XAI-based IoT / Network Forensics & Core \\
+125 & xplainable AI-based innovative hybrid ensemble model for intrusion detection & IoT Intrusion Detection (ML-based) & Core \\
+126 & Comprehensive Analysis on Machine learning and Deep learning based Intrusion Detection in the Internet of Things & Survey / Review Papers & Supporting \\
+127 & Design and Evaluation of an Adaptive Intrusion Detection Framework for IoT-Edge Networks Using Hybrid Machine Learning and Deep Reinforcement Learning Techniques & IoT Intrusion Detection (DL-based) & Core \\
+128 & Digital forensic analysis of intelligent and smart IoT devices & IoT Forensics Frameworks & Supporting \\
+129 & Enhancing IoT Forensics with Machine Learning-BasedAnomaly Detection & IoT Forensics Frameworks & Supporting \\
+130 & Evidence Detection in Cloud Forensics Classifying Cyber-Attacks in IaaS Environments using machine learning & Digital Forensics Automation / AI & Supporting \\
+131 & Generative AI for cyber threat intelligence applications, challenges, and analysis of real-world case studies & General AI / Security Background & Contextual \\
+132 & Hybrid Learning Approach For Intrusion Detection In Network Security Using Ensemble Methods & IoT Intrusion Detection (ML-based) & Core \\
+133 & Improving System Security Machine Learning Algorithm-Based Intrusion Detection System & IoT Intrusion Detection (ML-based) & Core \\
+134 & Intrusion detection in the internet of things using convolutional neural networks an explainable AI approach & Explainable AI for Intrusion Detection & Core \\
+135 & IoT-CAD A comprehensive Digital Forensics dataset for AI-based & Datasets / Benchmark Papers & Core \\
+136 & LLM-Enhanced Security Framework for IoT Network Anomaly Detection and Malicious Devices Identification & IoT Intrusion / Botnet Detection & Supporting \\
+137 & Network Intrusion Detection System Using Hybrid Boosting and Machine Learning Technique & IoT Intrusion Detection (ML-based) & Core \\
+138 & Transactions on Emerging Telecommunications Technologies - 2025 - Walling - An Extensive Review of Machine Learning and & Survey / Review Papers & Supporting \\
+139 & WIREs Data Min Knowl - 2025 - Mallidi - Optimizing Intrusion Detection for IoT A Systematic Review of Machine Learning & Survey / Review Papers & Supporting \\
+140 & Automation for digital forensics Towards a classification modelfor the community & Digital Forensics Automation / AI & Supporting \\
+141 & Cloud Forensics in Virtual Machines Using Transparent DeepLearning Techniques & XAI-based IoT / Network Forensics & Core \\
+142 & Data for Digital Forensics Why a Discussion on How Realistic isSynthetic Data is Dispensable & Digital / Network Forensics Background & Contextual \\
+143 & Digital forensics and incident response management model for IoT based agriculture & IoT Forensics Frameworks & Supporting \\
+144 & Enhancing Digital Forensics Evidence Analysis with LargeLanguage Models & Digital / Network Forensics Background & Contextual \\
+145 & Ethical and Legal Aspects of Digital Forensics Algorithms TheCase of Digital Evidence Acquisition & Digital / Network Forensics Background & Contextual \\
+146 & FEAR A Novel Framework for Representing Digital ForensicArtifacts in Knowledge Graphs & Digital Forensics Automation / AI & Supporting \\
+147 & Forensic Analysis of Artifacts from Microsofts Multi-Agent LLMPlatform AutoGen & Digital Forensics Automation / AI & Supporting \\
+148 & FoRePlan Supporting Digital Forensics Readiness Planning forInternet of Vehicles & IoT Forensics Frameworks & Supporting \\
+149 & Industrial Internet of Things Ecosystems Security andDigital Forensics Achievements, Open Challenges, andFuture Directions & IoT Forensics Survey / Review & Supporting \\
+150 & Large language models applications, limitations, challenges, and recommendations in cybersecurity, digital forensics, and ethical hacking & Digital / Network Forensics Background & Contextual \\
+151 & Leveraging Federated Learning for File Fragments ClassificationBased on Depth-wise Separable Convolutions & Background / Low Relevance & Contextual \\
+152 & Leveraging LLMs for Memory Forensics A Comparative Analysis ofMalware Detection & Digital Forensics Automation / AI & Supporting \\
+153 & MemBERT Foundation model for memory forensics & Digital / Network Forensics Background & Contextual \\
+154 & Methodology for the Automated Metadata-BasedClassification of Incriminating Digital Forensic Artefacts & Digital Forensics Automation / AI & Supporting \\
+155 & POSTER A Digital Forensics Framework for Smart Settings & IoT Forensics Frameworks & Supporting \\
+156 & Timestamp-based Application Fingerprinting in NTFS & Background / Low Relevance & Contextual \\
+157 & Trustworthy AI-based Cyber-Attack Detector for Network CyberCrime Forensics & Digital Forensics Automation / AI & Supporting \\
+158 & Understanding Strategies and Challenges of TimestampTampering for Improved Digital Forensic Event Reconstruction & Digital / Network Forensics Background & Contextual \\
+159 & Unravelling Digital Forgeries A Systematic Survey on ImageManipulation Detection and Localization & IoT Forensics Survey / Review & Supporting \\
+160 & ntrusion detection system based on machine learning using least square support vector machine & General AI / Security Background & Contextual \\
+161 & SmartTrust a hybrid deep learning framework for real-time threat detection in cloud environments using Zero-Trust Architecture & IoT Intrusion Detection (DL-based) & Core \\
+162 & Statistical analysis of false positives and false negatives from real traffic with intrusion detection prevention systems & IoT Intrusion / Botnet Detection & Supporting \\
+163 & Advanced Network Packet Capturing Tool with RealTime Traffic Analysis and MultiProtocol Support & Background / Low Relevance & Contextual \\
+164 & Analyzing Network Traffic Features for IoT Malware Detection through Forensic Methods & IoT Forensics Frameworks & Supporting \\
+165 & A Comparative Study on a Multi-Source Hybrid Machine Learning Framework Integrating Deep Learning and Swarm Intelligence for Intelligent IoT Forensics and Threat Classification & IoT Forensics Frameworks & Supporting \\
+166 & Demystifying Video Traffic from IoT (Spy) Camera usingUndecrypted Network Traffic & IoT Intrusion / Botnet Detection & Supporting \\
+167 & Distributed agent-based real time network intrusion forensics system architecture design & Digital / Network Forensics Background & Contextual \\
+168 & Forensic of Things Revisiting Digital Forensic Investigations in Internet of Things & IoT Forensics Frameworks & Supporting \\
+169 & IoT Database Forensics An Investigation on HarperDB Security & IoT Forensics Frameworks & Supporting \\
+170 & IoT Forensic identification and classification of evidence incriminal investigations & IoT Forensics Frameworks & Supporting \\
+171 & IoT Ignorance is Digital Forensics Research Bliss A Survey toUnderstand IoT Forensics Definitions, Challenges and FutureResearch Directions & IoT Forensics Survey / Review & Supporting \\
+172 & Network Traffic Analysis for Real-Time Detection of Cyber Attacks & IoT Intrusion / Botnet Detection & Supporting \\
+173 & Packet Sniffer for Securing Network Communication Through Real-Time Decoding and Authentication & Background / Low Relevance & Contextual \\
+174 & Real-Time AI-Generated Face Detection A Deep Learning Framework using GAN & General AI / Security Background & Contextual \\
+175 & Real-Time Detection of Cyber Attacks on the IoT Devices & IoT Security Background & Contextual \\
+176 & Real-Time Handling of Network Monitoring Data Using a Data-Intensive Framework & Background / Low Relevance & Contextual \\
+177 & RTIFQLD An Integrated Framework for Real-Time IoT ForensicAnalysis via Incremental Q-Learning Modelled with ResourceAware DQN Operations & IoT Forensics Frameworks & Supporting \\
+178 & SAMIT Secure Multi-Authority Access Control with DynamicAttribute Updates for Embedded IoT-CPS & IoT Security Background & Contextual \\
+179 & ScaNeF-IoT Scalable Network Fingerprinting for IoT Devices & IoT Security Background & Contextual \\
+180 & Security Management of Horizontal IoT Platforms A Surveyand Comparison & IoT Forensics Survey / Review & Supporting \\
+181 & Systems-Level Attack Surface of Edge AgentDeployments on IoT & IoT Security Background & Contextual \\
+182 & Vulnerability Analysis of IoT Platforms A Case Study onThinger.io & IoT Security Background & Contextual \\
+183 & A comprehensive analysis of the role of artificial intelligence and machine learning in modern digital forensics and incident response & IoT Forensics Survey / Review & Supporting \\
+184 & A comprehensive study of Cybercrime and Digital Forensics through Machine Learning and AI & Digital Forensics Automation / AI & Supporting \\
+185 & A trustworthy cybersecurity model for transparent cyberattack detection using Bald Eagle Search tuned XGBoost and explainable AI & Explainable AI for Intrusion Detection & Core \\
+186 & AI-powered Forensic Science - EvidenceOptimizer Leveraging Hybrid Ensembled Models & Digital Forensics Automation / AI & Supporting \\
+187 & Artificial intelligence techniques for enhancing accuracy and efficiency in digital forensic analysis & Digital / Network Forensics Background & Contextual \\
+188 & a narrative review in application of artificial.2 & Survey / Review Papers & Supporting \\
+190 & Digital forensics and investigations meet artificial intelligence & Digital / Network Forensics Background & Contextual \\
+191 & Digital ForensicsAnalysisof IoT Nodes using Machine Learning & IoT Forensics Frameworks & Supporting \\
+192 & Enhanced intrusion detection in cybersecurity through dimensionality reduction and explainable artificial intelligence & Explainable AI for Intrusion Detection & Core \\
+\end{longtable}
+}
+
+\clearpage
+% ======================================================================
+\section*{Table S2. Core records mapped to the sections they support}
+\addcontentsline{toc}{section}{Table S2}
+
+\noindent The 82 core synthesis records and the sections of the article in which
+each is used. The mapping is applied by rule, not record by record: a record's
+classification label determines the section, because the article's taxonomy
+sections are organized on the same labels. The rule is
+
+\vspace{4pt}
+{\footnotesize
+\begin{tabular}{@{}L{6.2cm} l L{6.0cm}@{}}
+\toprule
+\textbf{Classification} & \textbf{Section} & \textbf{Section title} \\
+\midrule
+IoT intrusion detection, ML-based      & IV-A      & Machine Learning-Based IDS \\
+IoT intrusion detection, DL-based      & IV-B      & Deep Learning-Based IDS \\
+Federated learning for IoT IDS         & IV-C      & Federated Learning-Based IDS \\
+Explainable AI for intrusion detection & V-B, V-C  & Post-Hoc Explanation Methods; Intrinsic Explainable Models \\
+XAI-based IoT and network forensics    & V-D, VI   & Explanation Reliability; IoT Forensic Frameworks \\
+Datasets and benchmarks                & VII-A     & Public Datasets \\
+\bottomrule
+\end{tabular}
+}
+
+\vspace{6pt}
+\noindent In addition, every record below contributes to the counts in Tables~6
+and~7 (Section~III-H, Quantitative Synthesis) and to the gap statements in
+Section~VIII. The table therefore records the section in which a record is
+\emph{discussed}; its contribution to the quantitative results is not
+section-specific.
+
+\vspace{4pt}
+{\footnotesize
+\begin{longtable}{@{}r L{7.2cm} L{4.3cm} l@{}}
+\toprule
+\textbf{ID} & \textbf{Record} & \textbf{Classification} & \textbf{Section} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Record} & \textbf{Classification} & \textbf{Section} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{\footnotesize\itshape continued on the next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+4 & A Multi-Protocol Explainable AI-Based Framework for Real-Time IoT Forensics & XAI-based IoT / Network Forensics & V-D, VI \\
+7 & GeoForensic-AI A Lightweight and Explainable Forensic AI Framework for Modern Digital Ecosystems & XAI-based IoT / Network Forensics & V-D, VI \\
+10 & IoT-CAD A comprehensive Digital Forensics dataset for AI-based Cyberattack Attribution Detection methods in IoT environments & Datasets / Benchmark Papers & VII-A \\
+23 & Network Intrusion Datasets A Survey, Limitations, and Recommendations & Datasets / Benchmark Papers & VII-A \\
+24 & A Comparative Analysis of Machine Learning Techniques forBotnet Detection & IoT Intrusion Detection (ML-based) & IV-A \\
+26 & A deep learning anomaly detection frameworkwith explainability and robustness & IoT Intrusion Detection (DL-based) & IV-B \\
+27 & A Federated Learning based Botnet Detection Method forIndustrial Internet of Things & Federated Learning for IoT IDS & IV-C \\
+28 & A Graph-based Intrusion Detection System for MQTT-basedIoT Networks & IoT Intrusion Detection (DL-based) & IV-B \\
+32 & An Explainable AI-based Network Intrusion Detection System forBotnet Attacks & Explainable AI for Intrusion Detection & V-B, V-C \\
+33 & An IoT Botnet Prediction Model Using Frequency basedDependency Graph Proof-of-concept & IoT Intrusion Detection (DL-based) & IV-B \\
+34 & Anomaly Detection in Internet of Things Based on Logs UsingMachine Learning and Deep Learning Techniques & IoT Intrusion Detection (DL-based) & IV-B \\
+35 & Anomaly Detection of IoT traffic Based on LSTM and AttentionMechanism & IoT Intrusion Detection (DL-based) & IV-B \\
+38 & Build a malware detection software for IOT network UsingMachine learning & IoT Intrusion Detection (ML-based) & IV-A \\
+39 & Classification of Botnet Attacks in IoT Using a ConvolutionalNeural Network & IoT Intrusion Detection (DL-based) & IV-B \\
+40 & Collaborative Botnet Detection in Heterogeneous Devices ofInternet of Things using Federated Deep Learning & Federated Learning for IoT IDS & IV-C \\
+43 & DeepPower Non-intrusive and Deep Learning-based Detectionof IoT Malware Using Power Side Channels & IoT Intrusion Detection (DL-based) & IV-B \\
+46 & Detection of IoT Botnet Based on Convolutional Neural Networkand Linear Support Vector Machine & IoT Intrusion Detection (DL-based) & IV-B \\
+47 & Efficient Scanning Activity Detection in IoT Networks UsingEnsemble Learning & IoT Intrusion Detection (ML-based) & IV-A \\
+48 & Ensemble Learning Techniques for the Detection of IoT Botnets & IoT Intrusion Detection (ML-based) & IV-A \\
+50 & Hybrid Feature Selection for Efficient Detection of DDoS Attacksin IoT & IoT Intrusion Detection (ML-based) & IV-A \\
+52 & Machine Learning Algorithms on Botnet Traffic Ensembleand Simple Algorithms & IoT Intrusion Detection (ML-based) & IV-A \\
+53 & Machine Learning Approaches for Botnet Detection in NetworkTraffic & IoT Intrusion Detection (ML-based) & IV-A \\
+54 & Machine Learning based Intrusion Detection System for IoTApplications using Explainable AI & Explainable AI for Intrusion Detection & V-B, V-C \\
+55 & Machine Learning for Botnet Detection An Optimized FeatureSelection Approach & IoT Intrusion Detection (ML-based) & IV-A \\
+56 & Machine Learning for Intrusion Detection Stream ClassificationGuided by Clustering for Sustainable Security in IoT & IoT Intrusion Detection (ML-based) & IV-A \\
+61 & SIURU A Framework for Machine Learning Based AnomalyDetection in IoT Network Traffic & IoT Intrusion Detection (ML-based) & IV-A \\
+63 & Toward an approach using graph-theoretic for IoT botnetdetection & IoT Intrusion Detection (DL-based) & IV-B \\
+64 & Toward Enhancing Privacy Preservation of a FederatedLearning CNN Intrusion Detection System in IoT Methodand Empirical Study & Federated Learning for IoT IDS & IV-C \\
+65 & Towards a rooted subgraph classifierfor IoT botnet detection & IoT Intrusion Detection (DL-based) & IV-B \\
+66 & A Comparative Study of IDS-Based Deep Learning Models for IoTNetwork & Federated Learning for IoT IDS & IV-C \\
+67 & A Federated Learning Framework with Self-Attention and DeepReinforcement Learning for IoT Intrusion Detection & Federated Learning for IoT IDS & IV-C \\
+68 & A Federated Learning-Based Approach for IoT Malware Detection & Federated Learning for IoT IDS & IV-C \\
+69 & A Lightweight Network Intrusion Detection Method Based onProtocol-Aware Dynamic Inverted Residuals and aSliding-Window Multi-Batch Self-Knowledge Distillation & Federated Learning for IoT IDS & IV-C \\
+72 & A-THENA Early Intrusion Detection for IoT with Time-Aware HybridEncoding and Network-Specific Augmentation & Federated Learning for IoT IDS & IV-C \\
+76 & An Adaptive CGAN-Enhanced Federated Learning Model forIntrusion Detection in IoT & Federated Learning for IoT IDS & IV-C \\
+77 & An interpretable IoT intrusion detection method based on a hybrid deep learning model & Explainable AI for Intrusion Detection & V-B, V-C \\
+79 & Bringing IoT Intrusion Detection to the Edge & Federated Learning for IoT IDS & IV-C \\
+80 & Deep Learning for IoT Intrusion Detection based on LSTMs-AE & Federated Learning for IoT IDS & IV-C \\
+82 & Efficient Intrusion Detection on Edge-IoT with Shallow-DeepHybrid Fusion Neural Networks & Federated Learning for IoT IDS & IV-C \\
+83 & Evaluating Machine Learning Methods for Intrusion Detectionin IoT & Federated Learning for IoT IDS & IV-C \\
+85 & Federated Deep Learning Models for Intrusion Detection in IoT & Federated Learning for IoT IDS & IV-C \\
+87 & Federated Learning-Based Anomaly Detection with Isolation Forest in the IoT-Edge Continuum & Federated Learning for IoT IDS & IV-C \\
+90 & IEDL-IDS An Image-Enhanced Encoder-Based Deep LearningScheme for Intrusion Detection Systems & Federated Learning for IoT IDS & IV-C \\
+91 & Intrusion Detection System Focused on Deep Learning for MobileIoT Networks & Federated Learning for IoT IDS & IV-C \\
+92 & LNNIDS A Hybrid Liquid Neural Network based IDS forKnown and Unknown IoT Attacks & Federated Learning for IoT IDS & IV-C \\
+93 & PCAP-Backdoor Backdoor Generator in Network Traffic for IntrusionDetection Systems & Federated Learning for IoT IDS & IV-C \\
+95 & Quantum-safe Federated Learning Framework for CyberThreat Detection in 5G-enabled IoT Ecosystems & Federated Learning for IoT IDS & IV-C \\
+96 & Realization for Implementing Federated Learning BasedIntrusion Detection with Non-IID IoT Datasets & Datasets / Benchmark Papers & VII-A \\
+97 & Revolutionizing IoT Security A Blockchain and Federated Learning-Based Anomaly Detection System & Federated Learning for IoT IDS & IV-C \\
+98 & sSecure Net A Hybrid CNN-LSTM-based Intrusion DetectionSystem for Securing IoT Networks & Federated Learning for IoT IDS & IV-C \\
+99 & Study for Integrating IoT-IDS Datasets Machine and DeepLearning for Secure IoT Network System & Datasets / Benchmark Papers & VII-A \\
+102 & Enhanced Intrusion Detection for IoT Networks Using Machine Learning Approach & IoT Intrusion Detection (ML-based) & IV-A \\
+103 & Intrusion Detection in IoT and IIoT Comparing Lightweight Machine Learning Techniques Using TON IoT WUSTL-IIOT-2021 and EdgeIIoTset Datasets & Datasets / Benchmark Papers & VII-A \\
+104 & Optimizing IoT intrusion detection system feature selection versus feature extraction in machine learning & IoT Intrusion Detection (ML-based) & IV-A \\
+105 & Optimizing IoT Intrusion Detection Using Balanced Class Distribution, Feature Selection, and Ensemble Machine Learning Techniques & IoT Intrusion Detection (ML-based) & IV-A \\
+106 & A versatile XAI-based framework for efficient and explainable intrusion detection systems & Explainable AI for Intrusion Detection & V-B, V-C \\
+107 & An explainable and robust ensemble-based framework for malware detection & Explainable AI for Intrusion Detection & V-B, V-C \\
+108 & An Explainable AI Framework for Intrusion Detection Using SHAP and LIME & Explainable AI for Intrusion Detection & V-B, V-C \\
+109 & E-XAI Evaluating Black-Box Explainable AI Frameworks for Network Intrusion Detection & Explainable AI for Intrusion Detection & V-B, V-C \\
+111 & Evaluating machine learning-based intrusion detection systems with explainable AI enhancing transparency and interpretability & Explainable AI for Intrusion Detection & V-B, V-C \\
+112 & Explainable AI and Random Forest based reliable intrusion detection system & Explainable AI for Intrusion Detection & V-B, V-C \\
+113 & Explainable AI for Forensic Analysis A Comparative Study of SHAP and LIME in Intrusion Detection Models & XAI-based IoT / Network Forensics & V-D, VI \\
+114 & Explainable AI-driven intrusion detection for securing IoT-enabled autonomous transportation systems & Explainable AI for Intrusion Detection & V-B, V-C \\
+115 & Explainable artificial intelligence for botnet detection in internet of things & Explainable AI for Intrusion Detection & V-B, V-C \\
+116 & Explainable digital forensics AI Towards mitigating distrust in AIbased digital forensics analysis using interpretable models & XAI-based IoT / Network Forensics & V-D, VI \\
+117 & Explainable AI for Intrusion Detection Systems LIME and SHAP Applicability on Multi-Layer Perceptron & Explainable AI for Intrusion Detection & V-B, V-C \\
+118 & Explainable Artificial Intelligence for Resilient Security Applications in the Internet of Things & Explainable AI for Intrusion Detection & V-B, V-C \\
+119 & False Positive Identification in Intrusion DetectionUsing XAI & Explainable AI for Intrusion Detection & V-B, V-C \\
+121 & L-xaids A LIME-based eXplainable AI framework for intrusion detection systems & Explainable AI for Intrusion Detection & V-B, V-C \\
+122 & Network Forensics using Deep Q-Networks and Explainable Artificial Intelligence & XAI-based IoT / Network Forensics & V-D, VI \\
+124 & WIREs Forensic Science - 2021 - Hall - Explainable artificial intelligence for digital forensics & XAI-based IoT / Network Forensics & V-D, VI \\
+125 & xplainable AI-based innovative hybrid ensemble model for intrusion detection & IoT Intrusion Detection (ML-based) & IV-A \\
+127 & Design and Evaluation of an Adaptive Intrusion Detection Framework for IoT-Edge Networks Using Hybrid Machine Learning and Deep Reinforcement Learning Techniques & IoT Intrusion Detection (DL-based) & IV-B \\
+132 & Hybrid Learning Approach For Intrusion Detection In Network Security Using Ensemble Methods & IoT Intrusion Detection (ML-based) & IV-A \\
+133 & Improving System Security Machine Learning Algorithm-Based Intrusion Detection System & IoT Intrusion Detection (ML-based) & IV-A \\
+134 & Intrusion detection in the internet of things using convolutional neural networks an explainable AI approach & Explainable AI for Intrusion Detection & V-B, V-C \\
+135 & IoT-CAD A comprehensive Digital Forensics dataset for AI-based & Datasets / Benchmark Papers & VII-A \\
+137 & Network Intrusion Detection System Using Hybrid Boosting and Machine Learning Technique & IoT Intrusion Detection (ML-based) & IV-A \\
+141 & Cloud Forensics in Virtual Machines Using Transparent DeepLearning Techniques & XAI-based IoT / Network Forensics & V-D, VI \\
+161 & SmartTrust a hybrid deep learning framework for real-time threat detection in cloud environments using Zero-Trust Architecture & IoT Intrusion Detection (DL-based) & IV-B \\
+185 & A trustworthy cybersecurity model for transparent cyberattack detection using Bald Eagle Search tuned XGBoost and explainable AI & Explainable AI for Intrusion Detection & V-B, V-C \\
+192 & Enhanced intrusion detection in cybersecurity through dimensionality reduction and explainable artificial intelligence & Explainable AI for Intrusion Detection & V-B, V-C \\
+\end{longtable}
+}
+
+\clearpage
+% ======================================================================
+\section*{Table S3. Extraction fields and counting rules}
+\addcontentsline{toc}{section}{Table S3}
+
+\noindent The field extracted and the rule applied for every figure reported in
+Tables~6 and~7 of the article. Two denominators are used and each is stated in the
+table that uses it. Table~6 is computed over the 82 core records. Table~7 is
+computed over the 81 core records whose full text could be converted to
+machine-readable form; one core record could not be converted and is excluded
+from those counts.
+
+\vspace{4pt}
+\noindent The rows of Table~7 are not mutually exclusive: a study may name several
+explanation methods. A study counts under \emph{names} when the term appears
+anywhere in its full text, and under \emph{applies} only when the method is part
+of the study's own pipeline rather than its discussion of other work. Term-search
+hits in the low-count rows were read individually to apply that distinction, so
+the \emph{names} counts bound the \emph{applies} counts from above.
+
+\vspace{4pt}
+{\footnotesize
+\begin{longtable}{@{}l L{4.2cm} L{7.0cm} l@{}}
+\toprule
+\textbf{Table} & \textbf{Field} & \textbf{Counting rule} & \textbf{Denominator} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Table} & \textbf{Field} & \textbf{Counting rule} & \textbf{Denominator} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{\footnotesize\itshape continued on the next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+Table 6 & Category & Classification label carried by the record in the review database. Each core record carries exactly one label, so the six rows partition the 82 core records. & 82 core records \\
+Table 6 & n & Count of core records holding that label. & 82 core records \\
+Table 6 & \textbackslash\{\}\% of 82 & n divided by 82, rounded to the nearest integer. & 82 core records \\
+Table 7 & SHAP & Record counts under \emph{names} when the string ``SHAP'' or ``Shapley'' appears anywhere in its full text. & 81 core records \\
+Table 7 & LIME & As above for ``LIME'' or ``local interpretable model-agnostic''. & 81 core records \\
+Table 7 & Attention-based explanation & As above for ``attention'' used to explain a prediction, not merely as a model layer. Hits were read to apply that distinction. & 81 core records \\
+Table 7 & Grad-CAM & As above for ``Grad-CAM'' or ``gradient-weighted class activation''. & 81 core records \\
+Table 7 & DeepLIFT & As above for ``DeepLIFT''. & 81 core records \\
+Table 7 & Integrated Gradients & As above for ``integrated gradients''. & 81 core records \\
+Table 7 & Counterfactual explanation & As above for ``counterfactual'' used of an explanation. & 81 core records \\
+Table 7 & Anchors & As above for ``Anchors'' used as the explanation method of Ribeiro \emph{et al.} & 81 core records \\
+Table 7 & Applies Anchors or counterfactual explanation & Record counts only when the method is part of the study's own pipeline, not its discussion of other work. Every hit from the two rows above was read in full to decide this. & 81 core records \\
+Table 7 & Evaluates explanation quality quantitatively & Record counts when it reports a numerical fidelity, faithfulness or stability score for its own explanations. Visual inspection or a qualitative claim does not count. & 81 core records \\
+Table 7 & Reports explanation generation time & Record counts when it reports a time or latency figure for producing an explanation, as distinct from model inference time. & 81 core records \\
+Table 7 & Reports any timing or resource measurement & Record counts when it reports any latency, throughput, memory or energy measurement. & 81 core records \\
+Table 7 & Reports cross-dataset evaluation & Record counts when a model trained on one dataset is evaluated on a different dataset. Train/test splits of one dataset do not count. & 81 core records \\
+Table 7 & Implements evidence integrity & Record counts when hashing, signing or a chain-of-custody record is implemented as a working component, not described as future work or a design note. & 81 core records \\
+\end{longtable}
+}
+
+\end{document}

@@ -1,0 +1,107 @@
+% ======================================================================
+% Fig. 4 — Study classification and synthesis workflow
+% Vector redraw for single-column (3.5 in) placement.
+%
+% Two things changed from the raster version:
+%  1. The corpus figures were the superseded ACM counts (196 retained,
+%     87 core, 68 supporting). They now read 189, 82, 66, 41, which is
+%     what the article, Fig. 3 and the evidence files report.
+%  2. The three stages ran left to right, which forced every label below
+%     caption size once the figure was set to column width. They now run
+%     top to bottom, so no label is smaller than 6.6 pt.
+% ======================================================================
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+\definecolor{hdC}{HTML}{1F4E6B}
+\definecolor{hdF}{HTML}{E7EEF3}
+\definecolor{inF}{HTML}{EFF5F0}
+\definecolor{inC}{HTML}{2E6B3E}
+\definecolor{rule}{HTML}{98A3AB}
+\definecolor{txC}{HTML}{333333}
+
+\begin{document}
+\begin{tikzpicture}[
+  x=1in,y=1in,
+  font=\fontsize{7}{8.2}\selectfont,
+  stage/.style={draw=rule,semithick,rounded corners=2pt,anchor=north west,
+                inner sep=0pt,minimum width=3.44in},
+  hd/.style={anchor=north west,font=\fontsize{7.4}{8.4}\bfseries\selectfont,
+             text=hdC},
+  key/.style={draw=rule,thin,rounded corners=1.5pt,fill=hdF,anchor=north west,
+              align=center,font=\fontsize{6.6}{7.4}\selectfont,
+              text width=0.80in,minimum height=0.205in,inner ysep=1.6pt,inner xsep=1pt},
+  val/.style={draw=rule,thin,rounded corners=1.5pt,fill=white,anchor=north west,
+              align=left,font=\fontsize{6.6}{7.4}\selectfont,
+              text width=2.36in,minimum height=0.205in,inner ysep=1.6pt,inner xsep=3pt},
+  row/.style={anchor=north west,align=left,font=\fontsize{6.8}{8}\selectfont,
+              text=txC,text width=3.26in},
+  dn/.style={-{Latex[length=1.6mm,width=1.2mm]},semithick,draw=hdC}
+]
+
+%% ============ STAGE 1 : INPUT CORPUS ============
+\node[stage,fill=inF,minimum height=0.86in] (S1) at (0,0) {};
+\node[hd] at (0.07,-0.045) {Input corpus};
+\node[row] at (0.07,-0.195)
+  {\textbf{Search sources:} IEEE, ACM, Springer, Elsevier, Scopus and
+   Google Scholar, with backward and forward citation searching};
+\node[row] at (0.07,-0.455)
+  {\textbf{Retained corpus:} 189 categorized records};
+\node[row] at (0.07,-0.585)
+  {\textbf{Synthesis groups:} 82 core, 66 supporting, 41 contextual};
+\node[anchor=north west,font=\fontsize{6.4}{7.4}\selectfont,text=txC,
+      text width=3.26in] at (0.07,-0.715)
+  {All corpus-level results in this survey are computed over the 82 core records.};
+
+\draw[dn] (1.72,-0.86) -- (1.72,-1.00);
+
+%% ============ STAGE 2 : CLASSIFICATION MATRIX ============
+\node[stage,fill=white,minimum height=1.50in] (S2) at (0,-1.00) {};
+\node[hd] at (0.07,-1.045) {Classification matrix}
+;
+\node[anchor=north west,font=\fontsize{6.6}{7.6}\itshape\selectfont,text=txC]
+      at (0.07,-1.185) {Structured extraction and mapping};
+
+\node[key] at (0.07,-1.315) {Paper identity};
+\node[val] at (0.90,-1.315) {Title, objective, venue, year, topic category};
+\node[key] at (0.07,-1.555) {Technical fields};
+\node[val] at (0.90,-1.555) {Dataset, model or framework, metrics, validation design};
+\node[key] at (0.07,-1.795) {XAI fields};
+\node[val] at (0.90,-1.795) {Explanation method, target, XAI validation};
+\node[key] at (0.07,-2.035) {Forensic fields};
+\node[val] at (0.90,-2.035) {Real-time support, evidence value, forensic relevance};
+\node[key] at (0.07,-2.275) {Synthesis tags};
+\node[val] at (0.90,-2.275) {Category, synthesis role, limitations, future work};
+
+\draw[dn] (1.72,-2.50) -- (1.72,-2.64);
+
+%% ============ STAGE 3 : SURVEY SYNTHESIS ============
+\node[stage,fill=inF,minimum height=1.12in] (S3) at (0,-2.64) {};
+\node[hd] at (0.07,-2.685) {Survey synthesis};
+\node[row] at (0.07,-2.835)
+  {\textbf{Taxonomy design:} detection, datasets, evaluation, XAI, forensic
+   value, deployment};
+\node[row] at (0.07,-2.970)
+  {\textbf{Comparative analysis:} ML, DL and FL methods, real-time IDS,
+   XAI, datasets, frameworks};
+\node[row] at (0.07,-3.215)
+  {\textbf{Research gaps:} cross-dataset reliability, false positives,
+   explanation validation, evidence mapping};
+\node[row] at (0.07,-3.460)
+  {\textbf{Future directions:} forensic-ready real-time IDS, trustworthy
+   XAI, investigator reporting};
+
+%% ============ PRINCIPLE ============
+\node[draw=rule,semithick,rounded corners=2pt,fill=white,anchor=north west,
+      align=left,inner xsep=5pt,inner ysep=4pt,text width=3.30in,
+      font=\fontsize{6.6}{7.8}\selectfont,text=txC] at (0,-3.86)
+  {\textbf{Classification principle:} studies were not judged on reported
+   predictive performance alone. The synthesis also examined validation
+   strength, explanation quality, real-time capability, forensic usefulness
+   and evidence-support value.};
+
+\end{tikzpicture}
+\end{document}

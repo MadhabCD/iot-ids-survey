@@ -1,0 +1,85 @@
+% ======================================================================
+% Fig. 2 — Three-layer IoT architecture and forensic evidence locations
+% Vector redraw for single-column (3.5 in) placement.
+% Smallest text is 6.6 pt, so nothing falls far below the 8 pt caption.
+% Each layer carries its own evidence line; in the raster version the
+% four record types ran together as one unbroken block of text.
+% ======================================================================
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+\definecolor{appC}{HTML}{2E6B3E}
+\definecolor{netC}{HTML}{27548A}
+\definecolor{perC}{HTML}{B5651D}
+\definecolor{appF}{HTML}{EFF5F0}
+\definecolor{netF}{HTML}{EDF2F8}
+\definecolor{perF}{HTML}{FBF2E8}
+\definecolor{evC}{HTML}{3F3F3F}
+\definecolor{rule}{HTML}{98A3AB}
+
+\begin{document}
+\begin{tikzpicture}[
+  x=1in,y=1in,
+  font=\fontsize{7}{8.2}\selectfont,
+  band/.style={draw=rule,semithick,rounded corners=2pt,inner sep=0pt,
+               anchor=north west,minimum width=3.44in,minimum height=0.52in},
+  lab/.style={text=white,font=\fontsize{6.2}{7}\bfseries\selectfont,align=center,
+              rounded corners=2pt,anchor=north west,
+              text width=0.62in,minimum height=0.46in,inner sep=2pt},
+  ttl/.style={anchor=north west,font=\fontsize{7.2}{8}\bfseries\selectfont},
+  comp/.style={draw=rule,thin,rounded corners=1.5pt,fill=white,align=center,
+               font=\fontsize{6.6}{7.4}\selectfont,anchor=north west,
+               text width=0.598in,minimum height=0.26in,inner ysep=2pt,inner xsep=1pt},
+  ev/.style={anchor=north west,align=left,font=\fontsize{6.8}{8}\selectfont,
+             text=evC,text width=2.92in},
+  ud/.style={{Latex[length=1.3mm,width=1mm]}-{Latex[length=1.3mm,width=1mm]},
+             semithick,draw=rule}
+]
+
+%% ---------------- APPLICATION ----------------
+\node[band,fill=appF] (A) at (0,0) {};
+\node[lab,fill=appC]  at (0.03,-0.03) {APPLICATION\\LAYER};
+\node[ttl]            at (0.75,-0.04) {User services and applications};
+\node[comp] at (0.75,-0.20) {Smart home\\control};
+\node[comp] at (1.4275,-0.20) {Healthcare\\monitoring};
+\node[comp] at (2.105,-0.20) {Industrial\\management};
+\node[comp] at (2.7825,-0.20) {Cloud services\\and analytics};
+\node[ev]   at (0.06,-0.565) {\textbf{Evidence:} cloud activity records, user access logs, service logs};
+
+%% ---------------- NETWORK ----------------
+\node[band,fill=netF] (N) at (0,-0.80) {};
+\node[lab,fill=netC]  at (0.03,-0.83) {NETWORK\\LAYER};
+\node[ttl]            at (0.75,-0.84) {Communication, gateways and protocols};
+\node[comp] at (0.75,-1.00) {Gateways and\\edge nodes};
+\node[comp] at (1.4275,-1.00) {Wi-Fi, ZigBee,\\cellular};
+\node[comp] at (2.105,-1.00) {MQTT, CoAP,\\HTTPS};
+\node[comp] at (2.7825,-1.00) {Traffic and\\flow records};
+\node[ev]   at (0.06,-1.365) {\textbf{Evidence:} packet captures, flow records, gateway logs};
+
+%% ---------------- PERCEPTION ----------------
+\node[band,fill=perF] (P) at (0,-1.60) {};
+\node[lab,fill=perC]  at (0.03,-1.63) {PERCEPTION\\LAYER};
+\node[ttl]            at (0.75,-1.64) {Physical devices and sensors};
+\node[comp] at (0.75,-1.80) {Sensors and\\cameras};
+\node[comp] at (1.4275,-1.80) {Actuators and\\controllers};
+\node[comp] at (2.105,-1.80) {Smart meters\\and wearables};
+\node[comp] at (2.7825,-1.80) {Embedded IoT\\devices};
+\node[ev]   at (0.06,-2.165) {\textbf{Evidence:} device state, local logs, sensor events};
+
+%% ---------------- links ----------------
+\draw[ud] (3.36,-0.52) -- (3.36,-0.80);
+\draw[ud] (3.36,-1.32) -- (3.36,-1.60);
+
+%% ---------------- preservation footer ----------------
+\node[draw=rule,semithick,rounded corners=2pt,fill=white,anchor=north west,
+      align=left,inner xsep=5pt,inner ysep=4pt,text width=3.30in,
+      font=\fontsize{6.8}{8}\selectfont] at (0,-2.34)
+  {\textbf{Preservation at every layer:} timestamps, integrity checks and custody
+   records. Evidence may be generated, transferred or retained at any of the
+   three layers.};
+
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,174 @@
+% ======================================================================
+% Supplementary material for
+%   Investigator-Centered Real-Time IoT IDS Using ML and XAI:
+%   A Systematic Survey and Framework
+%
+% Tables S1, S2 and S3, as referenced in the article.
+% Compile with: pdflatex supplementary.tex   (twice, for the page refs)
+% ======================================================================
+\documentclass[10pt]{article}
+\usepackage[letterpaper,margin=0.9in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\usepackage{longtable,booktabs,array,ragged2e}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}\fancyhf{}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancyhead[L]{\footnotesize Das \textit{et al.}: Investigator-Centered Real-Time IoT IDS --- Supplementary Material}
+\fancyfoot[C]{\footnotesize S\thepage}
+\setlength{\LTcapwidth}{\textwidth}
+\renewcommand{\arraystretch}{1.15}
+
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+
+\begin{document}
+
+\begin{center}
+{\large\bfseries Supplementary Material}\\[4pt]
+{\bfseries Investigator-Centered Real-Time IoT IDS Using ML and XAI:\\
+A Systematic Survey and Framework}\\[4pt]
+Madhab Chandra Das, Sajid Ahmed, Qingzhong Liu\\
+Department of Computer Science, Sam Houston State University
+\end{center}
+
+\vspace{6pt}
+\noindent This document contains the three supplementary tables referenced in the
+article. Table~S1 lists the classified corpus. Table~S2 maps the core records to
+the sections they support. Table~S3 records the extraction field and counting rule
+behind every figure in Tables~6 and~7 of the article.
+
+\vspace{4pt}
+\noindent All three tables are generated from the review database
+(\texttt{Survey\_Paper\_01\_Table\_1\_Categorized.xlsx}), which is included in the
+replication package together with the scripts that reproduce every count reported
+in the article.
+
+\vspace{10pt}
+
+% ======================================================================
+\section*{Table S1. The classified corpus}
+\addcontentsline{toc}{section}{Table S1}
+
+\noindent The 189 records retained after duplicate removal, with the
+classification label each carries and its role in the synthesis. Three further
+records retrieved during the search were duplicates of records already held and
+are not listed. Core records are synthesized in depth and carry all corpus-level
+results; supporting records inform the narrative; contextual records provide
+background. Counts by role: 82 core, 66 supporting, 41 contextual.
+
+\vspace{4pt}
+{\footnotesize
+\begin{longtable}{@{}r L{7.4cm} L{4.5cm} l@{}}
+\toprule
+\textbf{ID} & \textbf{Record} & \textbf{Classification} & \textbf{Role} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Record} & \textbf{Classification} & \textbf{Role} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{\footnotesize\itshape continued on the next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\input{S1_rows}
+\end{longtable}
+}
+
+\clearpage
+% ======================================================================
+\section*{Table S2. Core records mapped to the sections they support}
+\addcontentsline{toc}{section}{Table S2}
+
+\noindent The 82 core synthesis records and the sections of the article in which
+each is used. The mapping is applied by rule, not record by record: a record's
+classification label determines the section, because the article's taxonomy
+sections are organized on the same labels. The rule is
+
+\vspace{4pt}
+{\footnotesize
+\begin{tabular}{@{}L{6.2cm} l L{6.0cm}@{}}
+\toprule
+\textbf{Classification} & \textbf{Section} & \textbf{Section title} \\
+\midrule
+IoT intrusion detection, ML-based      & IV-A      & Machine Learning-Based IDS \\
+IoT intrusion detection, DL-based      & IV-B      & Deep Learning-Based IDS \\
+Federated learning for IoT IDS         & IV-C      & Federated Learning-Based IDS \\
+Explainable AI for intrusion detection & V-B, V-C  & Post-Hoc Explanation Methods; Intrinsic Explainable Models \\
+XAI-based IoT and network forensics    & V-D, VI   & Explanation Reliability; IoT Forensic Frameworks \\
+Datasets and benchmarks                & VII-A     & Public Datasets \\
+\bottomrule
+\end{tabular}
+}
+
+\vspace{6pt}
+\noindent In addition, every record below contributes to the counts in Tables~6
+and~7 (Section~III-H, Quantitative Synthesis) and to the gap statements in
+Section~VIII. The table therefore records the section in which a record is
+\emph{discussed}; its contribution to the quantitative results is not
+section-specific.
+
+\vspace{4pt}
+{\footnotesize
+\begin{longtable}{@{}r L{7.2cm} L{4.3cm} l@{}}
+\toprule
+\textbf{ID} & \textbf{Record} & \textbf{Classification} & \textbf{Section} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Record} & \textbf{Classification} & \textbf{Section} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{\footnotesize\itshape continued on the next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\input{S2_rows}
+\end{longtable}
+}
+
+\clearpage
+% ======================================================================
+\section*{Table S3. Extraction fields and counting rules}
+\addcontentsline{toc}{section}{Table S3}
+
+\noindent The field extracted and the rule applied for every figure reported in
+Tables~6 and~7 of the article. Two denominators are used and each is stated in the
+table that uses it. Table~6 is computed over the 82 core records. Table~7 is
+computed over the 81 core records whose full text could be converted to
+machine-readable form; one core record could not be converted and is excluded
+from those counts.
+
+\vspace{4pt}
+\noindent The rows of Table~7 are not mutually exclusive: a study may name several
+explanation methods. A study counts under \emph{names} when the term appears
+anywhere in its full text, and under \emph{applies} only when the method is part
+of the study's own pipeline rather than its discussion of other work. Term-search
+hits in the low-count rows were read individually to apply that distinction, so
+the \emph{names} counts bound the \emph{applies} counts from above.
+
+\vspace{4pt}
+{\footnotesize
+\begin{longtable}{@{}l L{4.2cm} L{7.0cm} l@{}}
+\toprule
+\textbf{Table} & \textbf{Field} & \textbf{Counting rule} & \textbf{Denominator} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Table} & \textbf{Field} & \textbf{Counting rule} & \textbf{Denominator} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{\footnotesize\itshape continued on the next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\input{S3_rows}
+\end{longtable}
+}
+
+\end{document}

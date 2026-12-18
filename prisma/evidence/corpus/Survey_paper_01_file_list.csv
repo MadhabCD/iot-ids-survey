@@ -1,0 +1,193 @@
+SL,Name,Bucket
+1,A Comprehensive Analysis of Explainable AI for MalwareHunting.pdf,Bucket _03/XAI realtime IoT forensic
+2,A computational framework for IoT security integrating deep learning-based semantic algorithms for real-time threat response.pdf,Bucket _03/XAI realtime IoT forensic
+3,AI Enhanced Digital Forensics Automated Techniques for Efficient Investigation and Evidence Collection.pdf,Bucket _03/XAI realtime IoT forensic
+4,A_Multi-Protocol_Explainable_AI-Based_Framework_for_Real-Time_IoT_Forensics.pdf,Bucket _03/XAI realtime IoT forensic
+5,Digital Forensics for E-IoT Devices in Smart Cities.pdf,Bucket _03/XAI realtime IoT forensic
+6,Forensic Analysis on Internet of Things (IoT) Device Using Machine-to-Machine (M2M) Framework.pdf,Bucket _03/XAI realtime IoT forensic
+7,GeoForensic-AI_A_Lightweight_and_Explainable_Forensic_AI_Framework_for_Modern_Digital_Ecosystems.pdf,Bucket _03/XAI realtime IoT forensic
+8,IoT Cloud Security Review A Case Study Approach UsingEmerging Consumer-oriented Applications.pdf,Bucket _03/XAI realtime IoT forensic
+9,IoT Forensics Current Perspectives and Future Directions.pdf,Bucket _03/XAI realtime IoT forensic
+10,IoT-CAD A comprehensive Digital Forensics dataset for AI-based Cyberattack Attribution Detection methods in IoT environments.pdf,Bucket _03/XAI realtime IoT forensic
+11,Machine_Learning-Based_Non-Intrusive_Digital_Forensic_Service_for_Smart_Homes.pdf,Bucket _03/XAI realtime IoT forensic
+12,Real-Time_Detection_of_Cybercrime_and_Digital_Forensics_Automation_Using_AI-Based_Legal_Evidence_Collection_and_Preservation_Mechanisms (1).pdf,Bucket _03/XAI realtime IoT forensic
+13,Real-Time_Detection_of_Cybercrime_and_Digital_Forensics_Automation_Using_AI-Based_Legal_Evidence_Collection_and_Preservation_Mechanisms.pdf,Bucket _03/XAI realtime IoT forensic
+14,Survey on Explainable AI for Traditional Machine Learning and Domains.pdf,Bucket _03/XAI realtime IoT forensic
+15,Temporal Intelligence in AI-Enhanced Cyber Forensics using Time-Based Analysis for Proactive Threat Detection.pdf,Bucket _03/XAI realtime IoT forensic
+16,Toward_Intelligent_Monitoring_in_IoT_AI_Applications_for_Real-Time_Analysis_and_Prediction.pdf,Bucket _03/XAI realtime IoT forensic
+17,Trustworthy Adaptive AI for Real-Time Intrusion Detection in Industrial IoT Security.pdf,Bucket _03/XAI realtime IoT forensic
+18,User Compliance and Awareness towards Persuasive XAIInvestigating the Rhetorical Layer of LLM-generatedExplanations.pdf,Bucket _03/XAI realtime IoT forensic
+19,A LOGIC-BASED NETWORK FORENSIC MODEL FOR EVIDENCE ANALYSIS.pdf,Bucket_01
+20,A Probabilistic Network Forensic Model for Evidence Analysis.pdf,Bucket_01
+21,A_Comprehensive_Analysis_of_Network_Intrusion_Detection_in_Internet_of_Things_and_Wireless_Networks.pdf,Bucket_01
+22,A_Multi-Protocol_Explainable_AI-Based_Framework_for_Real-Time_IoT_Forensics.pdf,Bucket_01
+23,"[PDF] Network Intrusion Datasets_ A Survey, Limitations, and Recommendations _ Semantic Scholar.pdf",Bucket_01
+24,A Comparative Analysis of Machine Learning Techniques forBotnet Detection.pdf,Bucket_01/IoT botnet detection machine learning
+25,A Comparison of Stream Mining Algorithmson Botnet Detection.pdf,Bucket_01/IoT botnet detection machine learning
+26,A deep learning anomaly detection frameworkwith explainability and robustness.pdf,Bucket_01/IoT botnet detection machine learning
+27,A Federated Learning based Botnet Detection Method forIndustrial Internet of Things.pdf,Bucket_01/IoT botnet detection machine learning
+28,A Graph-based Intrusion Detection System for MQTT-basedIoT Networks.pdf,Bucket_01/IoT botnet detection machine learning
+29,A Hybrid Monitoring Framework for Anomaly Detection in SmartHome IoT Devices.pdf,Bucket_01/IoT botnet detection machine learning
+30,A Review on IoT Botnet.pdf,Bucket_01/IoT botnet detection machine learning
+31,A Survey on Botnets Attack Detection Utilizing Machine andDeep Learning Models.pdf,Bucket_01/IoT botnet detection machine learning
+32,An Explainable AI-based Network Intrusion Detection System forBotnet Attacks.pdf,Bucket_01/IoT botnet detection machine learning
+33,An IoT Botnet Prediction Model Using Frequency basedDependency Graph Proof-of-concept.pdf,Bucket_01/IoT botnet detection machine learning
+34,Anomaly Detection in Internet of Things Based on Logs UsingMachine Learning and Deep Learning Techniques.pdf,Bucket_01/IoT botnet detection machine learning
+35,Anomaly Detection of IoT traffic Based on LSTM and AttentionMechanism.pdf,Bucket_01/IoT botnet detection machine learning
+36,BOND Efficient and Frugal DL Model Co-design for Botnetdetection on IoT Gateways.pdf,Bucket_01/IoT botnet detection machine learning
+37,Botnet Detection in the Internet of Things through All-in-oneDeep Autoencoding.pdf,Bucket_01/IoT botnet detection machine learning
+38,Build a malware detection software for IOT network UsingMachine learning.pdf,Bucket_01/IoT botnet detection machine learning
+39,Classification of Botnet Attacks in IoT Using a ConvolutionalNeural Network.pdf,Bucket_01/IoT botnet detection machine learning
+40,Collaborative Botnet Detection in Heterogeneous Devices ofInternet of Things using Federated Deep Learning.pdf,Bucket_01/IoT botnet detection machine learning
+41,Comparison of Multiple Feature Selection Techniques forMachine Learning-Based Detection of IoT Attacks.pdf,Bucket_01/IoT botnet detection machine learning
+42,"Data-driven Curation, Learning and Analysis for InferringEvolving IoT Botnets in the Wild.pdf",Bucket_01/IoT botnet detection machine learning
+43,DeepPower Non-intrusive and Deep Learning-based Detectionof IoT Malware Using Power Side Channels.pdf,Bucket_01/IoT botnet detection machine learning
+44,Design of botnet security control based on a dynamic keyencryption communication mechanism.pdf,Bucket_01/IoT botnet detection machine learning
+45,Detect-IoT A Comparative Analysis of Machine LearningAlgorithms for Detecting Compromised IoT Devices.pdf,Bucket_01/IoT botnet detection machine learning
+46,Detection of IoT Botnet Based on Convolutional Neural Networkand Linear Support Vector Machine.pdf,Bucket_01/IoT botnet detection machine learning
+47,Efficient Scanning Activity Detection in IoT Networks UsingEnsemble Learning.pdf,Bucket_01/IoT botnet detection machine learning
+48,Ensemble Learning Techniques for the Detection of IoT Botnets.pdf,Bucket_01/IoT botnet detection machine learning
+49,FL4IoT IoT Device Fingerprinting and Identification UsingFederated Learning.pdf,Bucket_01/IoT botnet detection machine learning
+50,Hybrid Feature Selection for Efficient Detection of DDoS Attacksin IoT.pdf,Bucket_01/IoT botnet detection machine learning
+51,Improving Robustness in IoT Malware Detection throughExecution Order Analysis.pdf,Bucket_01/IoT botnet detection machine learning
+52,Machine Learning Algorithms on Botnet Traffic Ensembleand Simple Algorithms.pdf,Bucket_01/IoT botnet detection machine learning
+53,Machine Learning Approaches for Botnet Detection in NetworkTraffic.pdf,Bucket_01/IoT botnet detection machine learning
+54,Machine Learning based Intrusion Detection System for IoTApplications using Explainable AI.pdf,Bucket_01/IoT botnet detection machine learning
+55,Machine Learning for Botnet Detection An Optimized FeatureSelection Approach.pdf,Bucket_01/IoT botnet detection machine learning
+56,Machine Learning for Intrusion Detection Stream ClassificationGuided by Clustering for Sustainable Security in IoT.pdf,Bucket_01/IoT botnet detection machine learning
+57,Machine Learning-Enabled IoT Security Open Issues andChallenges Under Advanced Persistent Threats.pdf,Bucket_01/IoT botnet detection machine learning
+58,Malware Detection in Internet of Things Devices Based onAssociation Models.pdf,Bucket_01/IoT botnet detection machine learning
+59,MaMIoT Manipulation of Energy Market Leveraging HighWa?age IoT Botnets.pdf,Bucket_01/IoT botnet detection machine learning
+60,Mitigating IoT Botnet DDoS Attacks through MUD and eBPFbased Traffic Filtering.pdf,Bucket_01/IoT botnet detection machine learning
+61,SIURU A Framework for Machine Learning Based AnomalyDetection in IoT Network Traffic.pdf,Bucket_01/IoT botnet detection machine learning
+62,Supervised Detection of IoT Botnet Attacks.pdf,Bucket_01/IoT botnet detection machine learning
+63,Toward an approach using graph-theoretic for IoT botnetdetection.pdf,Bucket_01/IoT botnet detection machine learning
+64,Toward Enhancing Privacy Preservation of a FederatedLearning CNN Intrusion Detection System in IoT Methodand Empirical Study.pdf,Bucket_01/IoT botnet detection machine learning
+65,Towards a rooted subgraph classifierfor IoT botnet detection.pdf,Bucket_01/IoT botnet detection machine learning
+66,A Comparative Study of IDS-Based Deep Learning Models for IoTNetwork.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+67,A Federated Learning Framework with Self-Attention and DeepReinforcement Learning for IoT Intrusion Detection.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+68,A Federated Learning-Based Approach for IoT Malware Detection.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+69,A Lightweight Network Intrusion Detection Method Based onProtocol-Aware Dynamic Inverted Residuals and aSliding-Window Multi-Batch Self-Knowledge Distillation.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+70,A Real-Time Profiling Method to Detect Atacks on IoT NetworksUsing LSTM and 1-DCNN.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+71,"A Survey on IoT?LLM Integration for Smart Cities Intelligence,Security, and Sustainability.pdf",Bucket_01/IoT intrusion detection DL & ML & FL
+72,A-THENA Early Intrusion Detection for IoT with Time-Aware HybridEncoding and Network-Specific Augmentation.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+73,Adaptive Privacy-Security Orchestration Framework inDistributed Contextual Intelligence Systems for IoT.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+74,Adversarial Machine Learning in IoT Security AComprehensive Survey.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+75,"AI-Enabled IoT Security A Survey on Advances, Challenges, andCross-Domain Collaborative Frameworks.pdf",Bucket_01/IoT intrusion detection DL & ML & FL
+76,An Adaptive CGAN-Enhanced Federated Learning Model forIntrusion Detection in IoT.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+77,An interpretable IoT intrusion detection method based on a hybrid deep learning model.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+78,Blockchain-Based Federated Learning for Securing Internetof Things A Comprehensive Survey.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+79,Bringing IoT Intrusion Detection to the Edge.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+80,Deep Learning for IoT Intrusion Detection based on LSTMs-AE.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+81,Distributed and Collaborative Lightweight Edge Federated Learningfor IoT Zombie Devices Detection.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+82,Efficient Intrusion Detection on Edge-IoT with Shallow-DeepHybrid Fusion Neural Networks.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+83,Evaluating Machine Learning Methods for Intrusion Detectionin IoT.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+84,Evaluation of Thermal Stress on IoT-based Federated Learning.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+85,Federated Deep Learning Models for Intrusion Detection in IoT.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+86,Federated In-Network Machine Learning forPrivacy-Preserving IoT Traffic Analysis.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+87,Federated Learning-Based Anomaly Detection with Isolation Forest in the IoT-Edge Continuum.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+88,FL-DABE-BC A Privacy-Enhanced Decentralized Authenticationand Secure Communication Framework for FL in IoT-EnabledSmart Cities.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+89,Human Immune System Inspired Security for Federated Learning-Empowered Internet of Things.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+90,IEDL-IDS An Image-Enhanced Encoder-Based Deep LearningScheme for Intrusion Detection Systems.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+91,Intrusion Detection System Focused on Deep Learning for MobileIoT Networks.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+92,LNNIDS A Hybrid Liquid Neural Network based IDS forKnown and Unknown IoT Attacks.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+93,PCAP-Backdoor Backdoor Generator in Network Traffic for IntrusionDetection Systems.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+94,Poster Abstract Deep Learning driven Anomaly based IntrusionDetection System for IoT.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+95,Quantum-safe Federated Learning Framework for CyberThreat Detection in 5G-enabled IoT Ecosystems.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+96,Realization for Implementing Federated Learning BasedIntrusion Detection with Non-IID IoT Datasets.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+97,Revolutionizing IoT Security A Blockchain and Federated Learning-Based Anomaly Detection System.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+98,sSecure Net A Hybrid CNN-LSTM-based Intrusion DetectionSystem for Securing IoT Networks.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+99,Study for Integrating IoT-IDS Datasets Machine and DeepLearning for Secure IoT Network System.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+100,Study of Deep Learning Architectures for Network IntrusionDetection.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+101,Toward Deep Learning based Intrusion Detection System ASurvey.pdf,Bucket_01/IoT intrusion detection DL & ML & FL
+102,Enhanced_Intrusion_Detection_for_IoT_Networks_Using_Machine_Learning_Approach.pdf,Bucket_01/IoT intrusion detection machine learning
+103,Intrusion_Detection_in_IoT_and_IIoT_Comparing_Lightweight_Machine_Learning_Techniques_Using_TON_IoT_WUSTL-IIOT-2021_and_EdgeIIoTset_Datasets.pdf,Bucket_01/IoT intrusion detection machine learning
+104,Optimizing IoT intrusion detection system feature selection versus feature extraction in machine learning.pdf,Bucket_01/IoT intrusion detection machine learning
+105,"Optimizing IoT Intrusion Detection Using Balanced Class Distribution, Feature Selection, and Ensemble Machine Learning Techniques.pdf",Bucket_01/IoT intrusion detection machine learning
+106,A versatile XAI-based framework for efficient and explainable intrusion detection systems.pdf,Bucket_02
+107,An explainable and robust ensemble-based framework for malware detection.pdf,Bucket_02
+108,An_Explainable_AI_Framework_for_Intrusion_Detection_Using_SHAP_and_LIME.pdf,Bucket_02
+109,E-XAI_Evaluating_Black-Box_Explainable_AI_Frameworks_for_Network_Intrusion_Detection.pdf,Bucket_02
+110,EVALUATING EXPLAINABLE AI FOR DEEP LEARNING-BASED.pdf,Bucket_02
+111,Evaluating machine learning-based intrusion detection systems with explainable AI enhancing transparency and interpretability.pdf,Bucket_02
+112,Explainable AI and Random Forest based reliable intrusion detection system.pdf,Bucket_02
+113,Explainable AI for Forensic Analysis A Comparative Study of SHAP and LIME in Intrusion Detection Models.pdf,Bucket_02
+114,Explainable AI-driven intrusion detection for securing IoT-enabled autonomous transportation systems.pdf,Bucket_02
+115,Explainable artificial intelligence for botnet detection in internet of things.pdf,Bucket_02
+116,Explainable digital forensics AI Towards mitigating distrust in AIbased digital forensics analysis using interpretable models.pdf,Bucket_02
+117,Explainable_AI_for_Intrusion_Detection_Systems_LIME_and_SHAP_Applicability_on_Multi-Layer_Perceptron.pdf,Bucket_02
+118,Explainable_Artificial_Intelligence_for_Resilient_Security_Applications_in_the_Internet_of_Things.pdf,Bucket_02
+119,False Positive Identification in Intrusion DetectionUsing XAI.pdf,Bucket_02
+120,Forensics and security issues in the Internet of Things.pdf,Bucket_02
+121,L-xaids A LIME-based eXplainable AI framework for intrusion detection systems.pdf,Bucket_02
+122,Network_Forensics_using_Deep_Q-Networks_and_Explainable_Artificial_Intelligence.pdf,Bucket_02
+123,Review of eXplainable artificial intelligence for cybersecurity systems.pdf,Bucket_02
+124,WIREs Forensic Science - 2021 - Hall - Explainable artificial intelligence for digital forensics.pdf,Bucket_02
+125,xplainable AI-based innovative hybrid ensemble model for intrusion detection.pdf,Bucket_02
+126,Comprehensive_Analysis_on_Machine_learning_and_Deep_learning_based_Intrusion_Detection_in_the_Internet_of_Things.pdf,Bucket_04
+127,Design  and  Evaluation  of  an  Adaptive  Intrusion  Detection Framework  for  IoT-Edge  Networks  Using  Hybrid  Machine Learning and Deep Reinforcement Learning Techniques.pdf,Bucket_04
+128,Digital forensic analysis of intelligent and smart IoT devices.pdf,Bucket_04
+129,Enhancing IoT Forensics with Machine Learning-BasedAnomaly Detection.pdf,Bucket_04
+130,Evidence   Detection   in   Cloud   Forensics   Classifying   Cyber-Attacks   in   IaaS   Environments using machine learning.pdf,Bucket_04
+131,"Generative AI for cyber threat intelligence applications, challenges, and analysis of real-world case studies.pdf",Bucket_04
+132,Hybrid Learning Approach For Intrusion Detection In Network Security Using Ensemble Methods.pdf,Bucket_04
+133,Improving_System_Security_Machine_Learning_Algorithm-Based_Intrusion_Detection_System.pdf,Bucket_04
+134,Intrusion detection in the internet of things using convolutional neural networks an explainable AI approach.pdf,Bucket_04
+135,IoT-CAD A comprehensive Digital Forensics dataset for AI-based.pdf,Bucket_04
+136,LLM-Enhanced_Security_Framework_for_IoT_Network_Anomaly_Detection_and_Malicious_Devices_Identification.pdf,Bucket_04
+137,Network_Intrusion_Detection_System_Using_Hybrid_Boosting_and_Machine_Learning_Technique.pdf,Bucket_04
+138,Transactions on Emerging Telecommunications Technologies - 2025 - Walling - An Extensive Review of Machine Learning and.pdf,Bucket_04
+139,WIREs Data Min   Knowl - 2025 - Mallidi - Optimizing Intrusion Detection for IoT  A Systematic Review of Machine Learning.pdf,Bucket_04
+140,Automation for digital forensics Towards a classification modelfor the community.pdf,Bucket_04/digital forensics machine learning
+141,Cloud Forensics in Virtual Machines Using Transparent DeepLearning Techniques.pdf,Bucket_04/digital forensics machine learning
+142,Data for Digital Forensics Why a Discussion on ?How Realistic isSynthetic Data? is Dispensable.pdf,Bucket_04/digital forensics machine learning
+143,Digital forensics and incident response management model for IoT based agriculture.pdf,Bucket_04/digital forensics machine learning
+144,Enhancing Digital Forensics Evidence Analysis with LargeLanguage Models.pdf,Bucket_04/digital forensics machine learning
+145,Ethical and Legal Aspects of Digital Forensics Algorithms TheCase of Digital Evidence Acquisition.pdf,Bucket_04/digital forensics machine learning
+146,FEAR A Novel Framework for Representing Digital ForensicArtifacts in Knowledge Graphs.pdf,Bucket_04/digital forensics machine learning
+147,Forensic Analysis of Artifacts from Microsoft?s Multi-Agent LLMPlatform AutoGen.pdf,Bucket_04/digital forensics machine learning
+148,FoRePlan Supporting Digital Forensics Readiness Planning forInternet of Vehicles.pdf,Bucket_04/digital forensics machine learning
+149,"Industrial Internet of Things Ecosystems Security andDigital Forensics Achievements, Open Challenges, andFuture Directions.pdf",Bucket_04/digital forensics machine learning
+150,"Large language models applications, limitations, challenges, and recommendations in cybersecurity, digital forensics, and ethical hacking.pdf",Bucket_04/digital forensics machine learning
+151,Leveraging Federated Learning for File Fragments ClassificationBased on Depth-wise Separable Convolutions.pdf,Bucket_04/digital forensics machine learning
+152,Leveraging LLMs for Memory Forensics A Comparative Analysis ofMalware Detection.pdf,Bucket_04/digital forensics machine learning
+153,MemBERT Foundation model for memory forensics.pdf,Bucket_04/digital forensics machine learning
+154,Methodology for the Automated Metadata-BasedClassification of Incriminating Digital Forensic Artefacts.pdf,Bucket_04/digital forensics machine learning
+155,POSTER A Digital Forensics Framework for Smart Settings.pdf,Bucket_04/digital forensics machine learning
+156,Timestamp-based Application Fingerprinting in NTFS.pdf,Bucket_04/digital forensics machine learning
+157,Trustworthy AI-based Cyber-Attack Detector for Network CyberCrime Forensics.pdf,Bucket_04/digital forensics machine learning
+158,Understanding Strategies and Challenges of TimestampTampering for Improved Digital Forensic Event Reconstruction.pdf,Bucket_04/digital forensics machine learning
+159,Unravelling Digital Forgeries A Systematic Survey on ImageManipulation Detection and Localization.pdf,Bucket_04/digital forensics machine learning
+160,ntrusion detection system based on machine learning using least square support vector machine.pdf,Bucket_05
+161,SmartTrust a hybrid deep learning framework for real-time threat detection in cloud environments using Zero-Trust Architecture.pdf,Bucket_05
+162,Statistical_analysis_of_false_positives_and_false_negatives_from_real_traffic_with_intrusion_detection_prevention_systems.pdf,Bucket_05
+163,Advanced_Network_Packet_Capturing_Tool_with_RealTime_Traffic_Analysis_and_MultiProtocol_Support.pdf,Bucket_05/Real-time IoT forensic
+164,Analyzing_Network_Traffic_Features_for_IoT_Malware_Detection_through_Forensic_Methods.pdf,Bucket_05/Real-time IoT forensic
+165,A_Comparative_Study_on_a_Multi-Source_Hybrid_Machine_Learning_Framework_Integrating_Deep_Learning_and_Swarm_Intelligence_for_Intelligent_IoT_Forensics_and_Threat_Classification.pdf,Bucket_05/Real-time IoT forensic
+166,Demystifying Video Traffic from IoT (Spy) Camera usingUndecrypted Network Traffic.pdf,Bucket_05/Real-time IoT forensic
+167,Distributed_agent-based_real_time_network_intrusion_forensics_system_architecture_design.pdf,Bucket_05/Real-time IoT forensic
+168,Forensic_of_Things_Revisiting_Digital_Forensic_Investigations_in_Internet_of_Things.pdf,Bucket_05/Real-time IoT forensic
+169,IoT Database Forensics An Investigation on HarperDB Security.pdf,Bucket_05/Real-time IoT forensic
+170,IoT Forensic identification and classification of evidence incriminal investigations.pdf,Bucket_05/Real-time IoT forensic
+171,"IoT Ignorance is Digital Forensics Research Bliss A Survey toUnderstand IoT Forensics Definitions, Challenges and FutureResearch Directions.pdf",Bucket_05/Real-time IoT forensic
+172,Network_Traffic_Analysis_for_Real-Time_Detection_of_Cyber_Attacks.pdf,Bucket_05/Real-time IoT forensic
+173,Packet_Sniffer_for_Securing_Network_Communication_Through_Real-Time_Decoding_and_Authentication.pdf,Bucket_05/Real-time IoT forensic
+174,Real-Time_AI-Generated_Face_Detection_A_Deep_Learning_Framework_using_GAN.pdf,Bucket_05/Real-time IoT forensic
+175,Real-Time_Detection_of_Cyber_Attacks_on_the_IoT_Devices.pdf,Bucket_05/Real-time IoT forensic
+176,Real-Time_Handling_of_Network_Monitoring_Data_Using_a_Data-Intensive_Framework.pdf,Bucket_05/Real-time IoT forensic
+177,RTIFQLD An Integrated Framework for Real-Time IoT ForensicAnalysis via Incremental Q-Learning Modelled with ResourceAware DQN Operations.pdf,Bucket_05/Real-time IoT forensic
+178,SAMIT Secure Multi-Authority Access Control with DynamicAttribute Updates for Embedded IoT-CPS.pdf,Bucket_05/Real-time IoT forensic
+179,ScaNeF-IoT Scalable Network Fingerprinting for IoT Devices.pdf,Bucket_05/Real-time IoT forensic
+180,Security Management of Horizontal IoT Platforms A Surveyand Comparison.pdf,Bucket_05/Real-time IoT forensic
+181,Systems-Level Attack Surface of Edge AgentDeployments on IoT.pdf,Bucket_05/Real-time IoT forensic
+182,Vulnerability Analysis of IoT Platforms A Case Study onThinger.io.pdf,Bucket_05/Real-time IoT forensic
+183,A comprehensive analysis of the role of artificial intelligence and machine learning in modern digital forensics and incident response.pdf,Bucket_06
+184,A comprehensive study of Cybercrime and Digital Forensics through Machine Learning and AI.pdf,Bucket_06
+185,A trustworthy cybersecurity model for transparent cyberattack detection using Bald Eagle Search tuned XGBoost and explainable AI.pdf,Bucket_06
+186,AI-powered_Forensic_Science_-_EvidenceOptimizer_Leveraging_Hybrid_Ensembled_Models.pdf,Bucket_06
+187,Artificial intelligence techniques for enhancing accuracy and efficiency in digital forensic analysis.pdf,Bucket_06
+188,a_narrative_review_in_application_of_artificial.2.pdf,Bucket_06
+189,Digital forensic analysis of intelligent and smart IoT devices.pdf,Bucket_06
+190,Digital forensics and investigations meet artificial intelligence.pdf,Bucket_06
+191,Digital ForensicsAnalysisof IoT Nodes using Machine Learning.pdf,Bucket_06
+192,Enhanced intrusion detection in cybersecurity through dimensionality reduction and explainable artificial intelligence.pdf,Bucket_06
