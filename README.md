@@ -10,8 +10,9 @@ from the evidence files, so any reader can check them without taking the article
 
 **Status: under review. Nothing here is peer reviewed yet.**
 
-> This work has been submitted to the IEEE for possible publication. Copyright may be
-> transferred without notice, after which this version may no longer be accessible.
+> Evidence files and replication scripts for a systematic review of forensic
+readiness in machine learning based IoT intrusion detection. Protocol
+registered at osf.io/njvq2
 
 ---
 
@@ -78,7 +79,7 @@ scripts/        verify_all.py, compute_kappa.py, draw_sample.py
 docs/           project website (GitHub Pages)
 ```
 
-To build the PDF you also need `ieeeaccess.cls` from the IEEE Access author template. It is
+To build the PDF you also need `eaccess.cls` from the IEEE Access author template. It is
 not redistributed here.
 
 ---
